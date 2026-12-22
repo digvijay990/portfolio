@@ -1,372 +1,2595 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Digvijay R. Borse | AI, Machine Learning & Data Analytics</title>
-  <meta name="description" content="Portfolio of Digvijay R. Borse, Computer Engineering graduate and incoming MSc Computing (Artificial Intelligence) student at Dublin City University. Explore machine learning, data science, Power BI and research projects.">
-  <meta name="theme-color" content="#f6f7f8">
-  <meta property="og:title" content="Digvijay R. Borse | AI, Machine Learning & Data Analytics">
-  <meta property="og:description" content="Machine learning, computer vision, business intelligence and applied research projects.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://digvijay990.github.io/portfolio/">
-  <meta property="og:image" content="https://digvijay990.github.io/portfolio/photo11.png">
-  <link rel="canonical" href="https://digvijay990.github.io/portfolio/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root{--bg:#f6f7f8;--paper:#fff;--ink:#12243a;--muted:#53657b;--line:#dce3e9;--navy:#142a43;--accent:#17675f;--accent-dark:#0c514b;--soft:#edf5f3;--shadow:0 12px 42px rgba(24,44,64,.07);--radius:18px;--max:1160px}
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth;scroll-padding-top:92px}
-    body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",Arial,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
-    h1,h2,h3,h4,p{margin:0}h1,h2,h3,h4{font-family:Manrope,"DM Sans",Arial,sans-serif;line-height:1.17;letter-spacing:-.035em}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}img{display:block;max-width:100%}ul{margin:0;padding:0;list-style:none}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #258979;outline-offset:4px}
-    .wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto}.skip{position:absolute;left:12px;top:-80px;background:var(--navy);color:white;padding:10px;z-index:100}.skip:focus{top:10px}
-    .site-header{position:sticky;top:0;z-index:20;background:rgba(246,247,248,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
-    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-family:Manrope,Arial,sans-serif;letter-spacing:-.035em;white-space:nowrap}.monogram{width:37px;height:37px;display:grid;place-items:center;border-radius:9px;background:var(--navy);color:white;font-size:13px;letter-spacing:.02em}.nav-links{display:flex;align-items:center;gap:23px;font-size:14px;font-weight:650;color:var(--muted)}.nav-links a{padding-block:12px}.nav-links a:hover,.nav-links a[aria-current="location"]{color:var(--accent-dark)}.nav-toggle{display:none;background:transparent;border:1px solid var(--line);padding:8px 12px;border-radius:8px;color:var(--ink)}
-    .button{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:14px;padding:12px 19px;border-radius:9px;border:1px solid transparent;min-height:44px;transition:background .18s,transform .18s,border-color .18s;white-space:nowrap}.button:hover{transform:translateY(-2px)}.primary{background:var(--accent);color:white}.primary:hover{background:var(--accent-dark)}.outline{border-color:#b8c6cf;background:white;color:var(--ink)}.outline:hover{border-color:var(--accent);color:var(--accent-dark)}.nav-cv{border-color:var(--line);background:var(--paper);padding:9px 15px}
-    .arrow{font-size:17px;line-height:1}.eyebrow{text-transform:uppercase;letter-spacing:.115em;font-size:11px;font-weight:800;color:var(--accent-dark);line-height:1.45}.hero{padding:60px 0 36px}.hero-layout{display:grid;grid-template-columns:1.25fr .75fr;gap:66px;align-items:center}.hero-copy{padding:14px 0}.name{font-size:clamp(40px,5.7vw,70px);letter-spacing:-.068em;margin:14px 0 10px;font-weight:800;line-height:1.04}.role{font-size:clamp(19px,2.45vw,29px);font-weight:700;color:var(--accent-dark);line-height:1.35;letter-spacing:-.035em}.hero-description{max-width:610px;color:var(--muted);font-size:17px;margin-top:21px;line-height:1.75}.actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:27px}.hero-socials{display:flex;gap:20px;flex-wrap:wrap;margin-top:24px;font-weight:650;font-size:14px;color:var(--muted)}.hero-socials a:hover{color:var(--accent);text-decoration:underline}.location{display:inline-flex;align-items:center;gap:8px}.dot{width:8px;height:8px;background:var(--accent);border-radius:50%;box-shadow:0 0 0 4px #d9eae5}
-    .portrait{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(146deg,#dfe8e9,#b3c6c9);min-height:385px;border-radius:var(--radius);border:1px solid #c9d6d8;box-shadow:var(--shadow);display:grid;grid-template-rows:1fr auto}.portrait::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(255,255,255,.35) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.35) 1px,transparent 1px);background-size:50px 50px;mask-image:linear-gradient(#0006,transparent 85%)}.portrait img{width:100%;height:350px;object-fit:contain;object-position:center 10%;align-self:end}.portrait-fallback{display:none;min-height:350px;align-items:center;justify-content:center;font-family:Manrope,Arial,sans-serif;font-size:72px;font-weight:800;color:var(--navy)}.portrait-caption{padding:18px 22px;background:var(--navy);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:12px}.portrait-caption strong{font-size:15px}.portrait-caption span{font-size:12px;color:#d1dee9}
-    .proof-strip{display:grid;grid-template-columns:repeat(3,1fr);margin-top:39px;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}.proof{padding:21px 25px;display:flex;gap:12px;align-items:center}.proof+.proof{border-left:1px solid var(--line)}.proof strong{font-size:24px;letter-spacing:-.045em;font-family:Manrope,Arial,sans-serif;line-height:1.1;white-space:nowrap}.proof span{font-size:13px;line-height:1.35;color:var(--muted)}
-    .section{padding:64px 0;border-top:1px solid var(--line)}.section:first-of-type{border-top:0}.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:25px}.section-head h2{font-size:clamp(27px,3.5vw,40px);font-weight:800;margin-top:6px}.section-head p{max-width:495px;color:var(--muted);font-size:15px}.intro-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:24px}.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}.card h3{font-size:20px;margin-bottom:10px}.card p{color:var(--muted);font-size:15px;line-height:1.75}.card p+p{margin-top:12px}.focus-list{display:grid;gap:14px;margin-top:15px}.focus-list li{display:flex;align-items:baseline;gap:12px;font-size:14px;color:var(--muted)}.focus-list li:before{content:"";width:7px;height:7px;flex:0 0 7px;background:var(--accent);border-radius:50%}.focus-list strong{color:var(--ink)}
-    .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.filter{background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:8px 14px;font-size:13px;font-weight:700;color:var(--muted)}.filter:hover{border-color:var(--accent);color:var(--accent)}.filter[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:white}.filter-status{font-size:13px;color:var(--muted);margin-left:auto;align-self:center}
-    .projects-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.project{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);display:flex;flex-direction:column;min-width:0;overflow:hidden;transition:transform .18s,box-shadow .18s}.project:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.project[hidden]{display:none}.project.featured{border-top:3px solid var(--accent)}.project-body{display:flex;flex-direction:column;flex:1;padding:23px}.project-main{flex:1}.project-category{font-size:11px;text-transform:uppercase;letter-spacing:.075em;font-weight:800;color:var(--accent-dark);margin-bottom:9px}.project h3{font-size:21px;line-height:1.23;margin-bottom:9px}.project p{color:var(--muted);font-size:14px;line-height:1.67}.outcome{padding:12px 13px;background:var(--soft);border-radius:8px;font-size:13px;color:var(--accent-dark);font-weight:650;margin:14px 0;line-height:1.5}.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}.tag{background:#f3f5f7;border:1px solid #e3e8ed;border-radius:5px;padding:3px 7px;color:#42576b;font-size:11.5px;font-weight:650;line-height:1.5}.project-actions{border-top:1px solid #e6ebee;margin-top:18px;padding-top:14px;display:flex;gap:13px;align-items:center;flex-wrap:wrap}.text-link{font-size:13px;color:var(--accent-dark);font-weight:800;display:inline-flex;align-items:center;gap:6px}.text-link:hover{text-decoration:underline}.project-image{height:140px;background:#ebf0f2;overflow:hidden;border-bottom:1px solid var(--line)}.project-image img{width:100%;height:100%;object-fit:cover}.project-visual{height:140px;padding:18px 22px;background:#eaf0f2;display:flex;align-items:center;justify-content:space-between;gap:14px;overflow:hidden;border-bottom:1px solid var(--line)}.project-visual strong{font-size:26px;letter-spacing:-.06em;line-height:1.1;color:var(--navy)}.project-visual small{display:block;font-size:11px;color:var(--muted);margin-top:8px;font-weight:650}.project-visual .bars{display:flex;height:75px;gap:7px;align-items:flex-end;flex:0 0 42%}.bars i{width:100%;border-radius:4px 4px 0 0;background:#7dada5}.bars i:nth-child(2n){background:#2d766e}.visual-rain .rain-grid{width:44%;height:76px;display:grid;grid-template-columns:repeat(6,1fr);gap:5px;align-items:end}.rain-grid i{width:100%;background:#689b99;border-radius:3px}.rain-grid i:nth-child(3n){background:#1d6b62}.project-visual.visual-rain{background:#e3efed}.visual-bi{background:#e7edf6}
-    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill-card{padding:21px 22px;background:var(--paper);border:1px solid var(--line);border-radius:13px}.skill-card h3{font-size:17px;line-height:1.3;margin-bottom:12px}.skill-card .tags{margin:0}.skill-card .tag{font-size:12px;padding:5px 8px}
-    .career-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:20px}.timeline{position:relative;padding-left:21px;display:grid;gap:24px}.timeline::before{content:"";position:absolute;left:5px;top:9px;bottom:14px;width:1px;background:#c6d1d9}.timeline-item{position:relative}.timeline-item::before{content:"";position:absolute;left:-21px;top:7px;width:11px;height:11px;background:var(--paper);border:3px solid var(--accent);border-radius:50%}.timeline-item h4{font-size:17px;line-height:1.35}.meta{font-size:13px;font-weight:700;color:var(--accent-dark);margin:4px 0 9px}.timeline-item p,.timeline-item li{font-size:14px;color:var(--muted);line-height:1.7}.bullets{display:grid;gap:6px;padding-left:16px;list-style:disc}.timeline-item .text-link{margin-top:12px}.career-grid .card h3{margin-bottom:25px}
-    .research-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.research-card{display:flex;flex-direction:column;gap:10px}.research-card h3{font-size:20px;margin:0}.status{display:inline-flex;width:fit-content;padding:4px 9px;background:var(--soft);color:var(--accent-dark);border-radius:5px;font-weight:800;font-size:11px;text-transform:uppercase;letter-spacing:.05em}.submitted{background:#edf1f6;color:#3b5874}.research-card .text-link{margin-top:auto}.credentials{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:20px}.credential-list{display:grid;gap:0;margin-top:10px}.credential-list li{display:flex;align-items:flex-start;gap:12px;padding:12px 0;border-bottom:1px solid #e8edf1;font-size:14px;color:var(--muted)}.credential-list li:last-child{border-bottom:0;padding-bottom:0}.credential-list strong{display:block;color:var(--ink);font-size:14px}.credential-list span{display:block;font-size:13px}.credential-marker{flex:0 0 24px;height:24px;border-radius:6px;background:var(--soft);color:var(--accent-dark);display:grid!important;place-items:center;font-weight:800}
-    .contact-section{padding:46px 0 58px}.contact-panel{background:var(--navy);color:white;border-radius:var(--radius);padding:42px;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}.contact-panel .eyebrow{color:#9ccfc8}.contact-panel h2{font-size:clamp(28px,4vw,42px);line-height:1.13;margin:7px 0 13px}.contact-panel p{color:#ccdae5;font-size:15px;max-width:530px}.contact-panel .actions{margin-top:20px}.contact-panel .primary{background:white;color:var(--navy)}.contact-panel .primary:hover{background:#def0eb}.contact-panel .outline{border-color:#728598;background:transparent;color:white}.contact-list{display:grid;gap:13px}.contact-list a{border-bottom:1px solid #ffffff28;padding:0 0 12px;color:white;font-size:14px;overflow-wrap:anywhere}.contact-list a:last-child{border-bottom:0;padding-bottom:0}.contact-list small{display:block;color:#a8baca;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}.contact-list a:hover{text-decoration:underline}
-    footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:13px}.footer-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-    @media(max-width:1000px){.nav-links{gap:14px;font-size:13px}.hero-layout{gap:32px}.projects-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.proof{padding:18px 17px}.proof strong{font-size:21px}.portrait img{height:330px}}
-    @media(max-width:760px){html{scroll-padding-top:74px}.wrap{width:min(var(--max),calc(100% - 32px))}.nav{min-height:64px;flex-wrap:wrap;gap:12px}.nav-toggle{display:inline-block;margin-left:auto}.nav-cv{display:none}.nav-links{display:none;flex:0 0 100%;padding:0 0 14px;flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links a{padding:10px 0;border-top:1px solid var(--line)}.hero{padding:35px 0 28px}.hero-layout{grid-template-columns:1fr;gap:23px}.hero-copy{padding:0}.name{font-size:46px}.hero-description{font-size:16px}.portrait{max-width:460px;width:100%;min-height:0}.portrait img{height:310px}.portrait-fallback{min-height:310px}.proof-strip{margin-top:24px;grid-template-columns:1fr}.proof+.proof{border-left:0;border-top:1px solid var(--line)}.section{padding:43px 0}.section-head{display:block;margin-bottom:20px}.section-head p{margin-top:9px}.intro-grid,.career-grid,.research-grid,.credentials,.contact-panel{grid-template-columns:1fr}.contact-panel{padding:26px;gap:25px}.filters{gap:7px}.filter-status{width:100%;margin-left:0}.portrait-caption{padding:14px 17px}.card{padding:22px}}
-    @media(max-width:490px){.projects-grid,.skills-grid{grid-template-columns:1fr}.brand{font-size:14px}.name{font-size:40px}.button{white-space:normal}.project-body{padding:20px}.portrait img{height:280px}.portrait-fallback{min-height:280px}.section-head h2{font-size:30px}.contact-panel h2{font-size:32px}}
-    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
-  </style>
-  <noscript><style>@media(max-width:760px){.nav-toggle{display:none}.nav-links{display:flex;flex-direction:row;flex-wrap:wrap;gap:10px;padding-bottom:10px}.nav-links a{border-top:0;padding:3px 0}}</style></noscript>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Digvijay R. Borse | AI, Machine Learning & Data Analytics</title>
+
+    <meta name="description" content="Professional portfolio of Digvijay R. Borse, specialising in Artificial Intelligence, Machine Learning, Data Science and Business Intelligence.">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <style>
+
+        /* ================= GLOBAL STYLES ================= */
+
+        :root {
+            --background: #f6f7f8;
+            --surface: #ffffff;
+            --primary: #142a43;
+            --accent: #17675f;
+            --accent-light: #edf5f3;
+            --text: #12243a;
+            --muted: #53657b;
+            --border: #dce3e9;
+            --shadow: 0 12px 40px rgba(24, 44, 64, 0.07);
+            --radius: 18px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 95px;
+        }
+
+        body {
+            font-family: "DM Sans", Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: "Manrope", Arial, sans-serif;
+            line-height: 1.25;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        button {
+            font-family: inherit;
+            cursor: pointer;
+        }
+
+        a:focus-visible,
+        button:focus-visible {
+            outline: 3px solid var(--accent);
+            outline-offset: 4px;
+        }
+
+        .container {
+            width: min(1160px, 92%);
+            margin: auto;
+        }
+
+        section {
+            padding: 75px 0;
+        }
+
+        .section-label {
+            color: var(--accent);
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+        }
+
+        .section-heading {
+            font-size: clamp(28px, 4vw, 40px);
+            letter-spacing: -1.5px;
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+
+        .section-description {
+            color: var(--muted);
+            max-width: 750px;
+            margin-bottom: 30px;
+        }
+
+        .section-border {
+            border-top: 1px solid var(--border);
+        }
+
+        .card {
+            background: var(--surface);
+            padding: 28px;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+
+        /* ================= NAVIGATION ================= */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(246, 247, 248, 0.97);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        nav {
+            min-height: 76px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 22px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 800;
+            font-family: "Manrope", sans-serif;
+            white-space: nowrap;
+        }
+
+        .brand-logo {
+            background: var(--primary);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            display: grid;
+            place-items: center;
+            font-size: 14px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+            font-size: 14px;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .menu-button {
+            display: none;
+            padding: 8px 12px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            background: white;
+            color: var(--primary);
+            font-size: 20px;
+        }
+
+        /* ================= BUTTONS ================= */
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 12px 20px;
+            border-radius: 9px;
+            font-size: 14px;
+            font-weight: 700;
+            border: 1px solid transparent;
+            transition: all 0.25s ease;
+        }
+
+        .button:hover {
+            transform: translateY(-3px);
+        }
+
+        .button-primary {
+            background: var(--accent);
+            color: white;
+        }
+
+        .button-primary:hover {
+            background: #0c514b;
+        }
+
+        .button-outline {
+            background: white;
+            color: var(--primary);
+            border-color: var(--border);
+        }
+
+        .button-outline:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        .button-group {
+            margin-top: 25px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        /* ================= HERO ================= */
+
+        .hero {
+            padding: 65px 0 40px;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.25fr 0.75fr;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .hero-name {
+            font-size: clamp(40px, 5.5vw, 70px);
+            letter-spacing: -4px;
+            line-height: 1.08;
+            font-weight: 800;
+            margin: 15px 0;
+        }
+
+        .hero-role {
+            font-size: clamp(20px, 2.5vw, 29px);
+            font-weight: 700;
+            color: var(--accent);
+            line-height: 1.4;
+        }
+
+        .hero-description {
+            color: var(--muted);
+            font-size: 17px;
+            margin-top: 20px;
+            max-width: 650px;
+        }
+
+        .hero-socials {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 20px;
+            color: var(--muted);
+            margin-top: 25px;
+            font-size: 14px;
+        }
+
+        .hero-socials a:hover {
+            color: var(--accent);
+        }
+
+        .profile-card {
+            overflow: hidden;
+            border-radius: var(--radius);
+            background: linear-gradient(135deg, #e1ebeb, #afc4c8);
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow);
+        }
+
+        .profile-card img {
+            width: 100%;
+            height: 390px;
+            object-fit: contain;
+            object-position: center top;
+        }
+
+        .profile-caption {
+            background: var(--primary);
+            color: white;
+            padding: 18px 22px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .profile-caption span {
+            color: #c5d6e2;
+            font-size: 12px;
+        }
+
+        /* ================= HIGHLIGHTS ================= */
+
+        .highlights {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: white;
+            margin-top: 40px;
+            overflow: hidden;
+        }
+
+        .highlight {
+            padding: 24px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .highlight:not(:last-child) {
+            border-right: 1px solid var(--border);
+        }
+
+        .highlight strong {
+            font-size: 28px;
+            color: var(--primary);
+            font-family: "Manrope", sans-serif;
+        }
+
+        .highlight span {
+            font-size: 13px;
+            color: var(--muted);
+            line-height: 1.5;
+        }
+
+        /* ================= ABOUT ================= */
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 24px;
+        }
+
+        .card h3 {
+            font-size: 21px;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .card p + p {
+            margin-top: 14px;
+        }
+
+        .interest-list {
+            list-style: none;
+        }
+
+        .interest-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin: 14px 0;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .interest-list i {
+            color: var(--accent);
+            margin-top: 5px;
+        }
+
+        /* ================= PROJECTS ================= */
+
+        .project-filters {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+
+        .filter-button {
+            border: 1px solid var(--border);
+            color: var(--muted);
+            background: white;
+            border-radius: 7px;
+            padding: 9px 16px;
+            font-size: 13px;
+            font-weight: 700;
+            transition: 0.2s;
+        }
+
+        .filter-button:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        .filter-button.active {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        .project-count {
+            margin-left: auto;
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 22px;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: 0.25s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .project-card[hidden] {
+            display: none;
+        }
+
+        .project-card.featured {
+            border-top: 3px solid var(--accent);
+        }
+
+        .project-image {
+            height: 180px;
+            width: 100%;
+            background: #e6edef;
+            object-fit: cover;
+        }
+
+        .project-placeholder {
+            height: 150px;
+            background: linear-gradient(
+                135deg, #dae9e7, #edf3f4
+            );
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 46px;
+        }
+
+        .project-body {
+            padding: 23px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .project-category {
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
+            color: var(--accent);
+            margin-bottom: 10px;
+        }
+
+        .project-title {
+            font-size: 21px;
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+
+        .project-description {
+            font-size: 14px;
+            color: var(--muted);
+            line-height: 1.7;
+            flex: 1;
+        }
+
+        .project-result {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--accent);
+            background: var(--accent-light);
+            border-radius: 8px;
+            padding: 12px;
+            margin-top: 15px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+            margin-top: 17px;
+        }
+
+        .tag {
+            background: #f3f5f7;
+            border: 1px solid #e3e8ed;
+            color: #42576b;
+            padding: 5px 9px;
+            border-radius: 5px;
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        .project-link {
+            margin-top: 20px;
+            padding-top: 14px;
+            border-top: 1px solid var(--border);
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--accent);
+        }
+
+        .project-link:hover {
+            text-decoration: underline;
+        }
+
+        /* ================= TECHNICAL SKILLS ================= */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .skill-card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 24px;
+        }
+
+        .skill-icon {
+            display: grid;
+            place-items: center;
+            width: 42px;
+            height: 42px;
+            margin-bottom: 15px;
+            border-radius: 9px;
+            background: var(--accent-light);
+            color: var(--accent);
+            font-size: 19px;
+        }
+
+        .skill-card h3 {
+            font-size: 17px;
+            margin-bottom: 10px;
+        }
+
+        .skill-card .tag {
+            font-size: 12px;
+        }
+
+        /* ================= EXPERIENCE ================= */
+
+        .career-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        .timeline {
+            margin-top: 25px;
+            padding-left: 22px;
+            border-left: 2px solid var(--border);
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-bottom: 28px;
+        }
+
+        .timeline-item:last-child {
+            padding-bottom: 0;
+        }
+
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+            left: -30px;
+            top: 5px;
+            width: 14px;
+            height: 14px;
+            background: white;
+            border: 3px solid var(--accent);
+            border-radius: 50%;
+        }
+
+        .timeline-item h4 {
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        .timeline-meta {
+            font-size: 13px;
+            color: var(--accent);
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .timeline-item ul {
+            padding-left: 18px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .timeline-item li {
+            margin-bottom: 7px;
+        }
+
+        .text-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            color: var(--accent);
+            font-weight: 700;
+            font-size: 13px;
+            margin-top: 12px;
+        }
+
+        .text-link:hover {
+            text-decoration: underline;
+        }
+
+        /* ================= RESEARCH ================= */
+
+        .research-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+        }
+
+        .status {
+            display: inline-block;
+            background: var(--accent-light);
+            color: var(--accent);
+            border-radius: 5px;
+            padding: 5px 9px;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+        }
+
+        .status-submitted {
+            background: #edf1f6;
+            color: #3b5874;
+        }
+
+        /* ================= ACHIEVEMENTS ================= */
+
+        .achievement-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+        }
+
+        .achievement-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            padding: 18px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .achievement-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .achievement-icon {
+            display: grid;
+            place-items: center;
+            width: 40px;
+            height: 40px;
+            flex-shrink: 0;
+            background: var(--accent-light);
+            color: var(--accent);
+            border-radius: 8px;
+        }
+
+        .achievement-item h4 {
+            font-size: 15px;
+            margin-bottom: 5px;
+        }
+
+        .achievement-item p {
+            font-size: 13px;
+        }
+
+        /* ================= CONTACT ================= */
+
+        .contact-panel {
+            background: var(--primary);
+            color: white;
+            border-radius: var(--radius);
+            padding: 45px;
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .contact-panel .section-label {
+            color: #9ccfc8;
+        }
+
+        .contact-panel h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .contact-panel p {
+            color: #ccdae5;
+            font-size: 15px;
+        }
+
+        .contact-panel .button-primary {
+            background: white;
+            color: var(--primary);
+        }
+
+        .contact-panel .button-outline {
+            background: transparent;
+            color: white;
+            border-color: #728598;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .contact-details a {
+            display: block;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #ffffff30;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-details a:last-child {
+            border-bottom: none;
+        }
+
+        .contact-details small {
+            display: block;
+            color: #a8baca;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 800;
+        }
+
+        /* ================= FOOTER ================= */
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 24px 0;
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        /* ================= BACK TO TOP ================= */
+
+        #backToTop {
+            position: fixed;
+            right: 22px;
+            bottom: 22px;
+            width: 43px;
+            height: 43px;
+            background: var(--primary);
+            color: white;
+            border-radius: 9px;
+            border: none;
+            display: none;
+            z-index: 999;
+            box-shadow: var(--shadow);
+        }
+
+        /* ================= RESPONSIVE DESIGN ================= */
+
+        @media (max-width: 1000px) {
+
+            .nav-links {
+                gap: 15px;
+            }
+
+            .hero-grid {
+                gap: 30px;
+            }
+
+            .project-grid,
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .highlight {
+                padding: 18px;
+            }
+
+        }
+
+        @media (max-width: 768px) {
+
+            section {
+                padding: 45px 0;
+            }
+
+            nav {
+                min-height: 65px;
+                flex-wrap: wrap;
+            }
+
+            .menu-button {
+                display: block;
+                margin-left: auto;
+            }
+
+            .nav-resume {
+                display: none;
+            }
+
+            .nav-links {
+                display: none;
+                width: 100%;
+                flex-direction: column;
+                align-items: flex-start;
+                padding-bottom: 20px;
+            }
+
+            .nav-links.open {
+                display: flex;
+            }
+
+            .nav-links li {
+                width: 100%;
+                padding: 7px 0;
+                border-bottom: 1px solid var(--border);
+            }
+
+            .hero-grid,
+            .about-grid,
+            .career-grid,
+            .research-grid,
+            .achievement-grid,
+            .contact-panel {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding-top: 35px;
+            }
+
+            .hero-name {
+                letter-spacing: -2px;
+            }
+
+            .profile-card {
+                width: 100%;
+                max-width: 460px;
+                margin: auto;
+            }
+
+            .profile-card img {
+                height: 320px;
+            }
+
+            .highlights {
+                grid-template-columns: 1fr;
+            }
+
+            .highlight:not(:last-child) {
+                border-right: none;
+                border-bottom: 1px solid var(--border);
+            }
+
+            .contact-panel {
+                padding: 25px;
+            }
+
+            .contact-panel h2 {
+                font-size: 30px;
+            }
+
+        }
+
+        @media (max-width: 500px) {
+
+            .project-grid,
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-name {
+                font-size: 42px;
+            }
+
+            .project-count {
+                width: 100%;
+                margin-left: 0;
+            }
+
+            .card {
+                padding: 22px;
+            }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            * {
+                scroll-behavior: auto !important;
+                transition: none !important;
+            }
+
+        }
+
+    </style>
+
 </head>
+
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <nav class="nav wrap" aria-label="Main navigation">
-      <a class="brand" href="#home"><span class="monogram" aria-hidden="true">DB</span> Digvijay R. Borse</a>
-      <button class="nav-toggle" id="menuToggle" type="button" aria-controls="navLinks" aria-expanded="false">Menu</button>
-      <div class="nav-links" id="navLinks">
-        <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#contact">Contact</a>
-      </div>
-      <a class="button nav-cv" href="Digvijay_Resume.pdf" target="_blank" rel="noopener">Résumé <span aria-hidden="true">↗</span></a>
-    </nav>
-  </header>
-  <main id="main">
-    <section class="hero wrap" id="home" aria-labelledby="hero-title">
-      <div class="hero-layout">
-        <div class="hero-copy">
-          <div class="eyebrow">Computer Engineering · Applied AI</div>
-          <h1 class="name" id="hero-title">Digvijay R. Borse</h1>
-          <p class="role">AI &amp; Machine Learning · Data Analytics · Business Intelligence</p>
-          <p class="hero-description">I build data-driven solutions that turn complex problems into practical insights — from computer vision and predictive modelling to interactive business intelligence dashboards. Incoming MSc Computing (Artificial Intelligence) student at Dublin City University.</p>
-          <div class="actions">
-            <a class="button primary" href="#projects">Explore my work <span class="arrow" aria-hidden="true">↓</span></a>
-            <a class="button outline" href="Digvijay_Resume.pdf" download>Download résumé <span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="hero-socials">
-            <span class="location"><span class="dot" aria-hidden="true"></span>Dublin, Ireland · From Jan 2027</span>
-            <a href="https://github.com/digvijay990" target="_blank" rel="noopener">GitHub ↗</a>
-            <a href="https://www.linkedin.com/in/digvijay-borse-41481b259" target="_blank" rel="noopener">LinkedIn ↗</a>
-          </div>
-        </div>
-        <div class="portrait">
-          <img src="photo11.png" alt="Portrait of Digvijay R. Borse" data-fallback="https://digvijay990.github.io/portfolio/photo11.png" fetchpriority="high">
-          <div class="portrait-fallback" aria-hidden="true">DB</div>
-          <div class="portrait-caption"><strong>Digvijay R. Borse</strong><span>AI &amp; data professional</span></div>
-        </div>
-      </div>
-      <div class="proof-strip" aria-label="Professional highlights">
-        <div class="proof"><strong>2×</strong><span>First Prize<br>INNOVATE 2024 &amp; 2025</span></div>
-        <div class="proof"><strong>IEEE</strong><span>Published researcher<br>Computer vision</span></div>
-        <div class="proof"><strong>10</strong><span>Projects showcased<br>Across AI &amp; analytics</span></div>
-      </div>
-    </section>
 
-    <section class="section" id="about">
-      <div class="wrap">
-        <div class="section-head"><div><div class="eyebrow">Profile</div><h2>About me</h2></div><p>Combining engineering fundamentals with applied machine learning and business insight.</p></div>
-        <div class="intro-grid">
-          <article class="card">
-            <h3>Engineering with a data-first mindset</h3>
-            <p>I am a Computer Engineering graduate from Pimpri Chinchwad College of Engineering, Pune (2022–2026), with hands-on experience in machine learning, deep learning, computer vision, data analytics and business intelligence.</p>
-            <p>My work spans agriculture, healthcare research, hydrology, real estate and sales analytics. I enjoy working across the full analytical workflow: understanding a problem, preparing data, building and evaluating models, and communicating findings through usable applications and dashboards.</p>
-          </article>
-          <article class="card">
-            <h3>Areas of interest</h3>
-            <ul class="focus-list">
-              <li><span><strong>Applied AI &amp; machine learning</strong> — intelligent systems, predictive models and evaluation</span></li>
-              <li><span><strong>Data science &amp; analytics</strong> — data preparation, statistical analysis and actionable insights</span></li>
-              <li><span><strong>Business intelligence</strong> — KPI dashboards, dimensional models and reporting</span></li>
-              <li><span><strong>Research &amp; deployment</strong> — practical, reproducible solutions</span></li>
+    <!-- ================= NAVIGATION ================= -->
+
+    <header>
+
+        <nav class="container">
+
+            <a href="#home" class="brand">
+                <span class="brand-logo">DB</span>
+                Digvijay R. Borse
+            </a>
+
+            <button class="menu-button"
+                    id="menuButton"
+                    aria-label="Toggle navigation"
+                    aria-controls="navLinks"
+                    aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#research">Research</a></li>
+                <li><a href="#contact">Contact</a></li>
+
             </ul>
-          </article>
-        </div>
-      </div>
-    </section>
 
-    <section class="section" id="projects">
-      <div class="wrap">
-        <div class="section-head"><div><div class="eyebrow">Portfolio</div><h2>Selected projects</h2></div><p>Applied work across computer vision, predictive modelling, research, dashboards and software development.</p></div>
-        <div class="filters" aria-label="Filter projects">
-          <button class="filter" type="button" data-filter="all" aria-pressed="true">All projects</button>
-          <button class="filter" type="button" data-filter="ai" aria-pressed="false">AI &amp; ML</button>
-          <button class="filter" type="button" data-filter="vision" aria-pressed="false">Computer vision</button>
-          <button class="filter" type="button" data-filter="analytics" aria-pressed="false">Data &amp; BI</button>
-          <button class="filter" type="button" data-filter="research" aria-pressed="false">Research</button>
-          <button class="filter" type="button" data-filter="development" aria-pressed="false">Development</button>
-          <span class="filter-status" id="projectCount" aria-live="polite">10 projects</span>
-        </div>
-        <div class="projects-grid" id="projectGrid">
-          <article class="project featured" data-categories="ai vision">
-            <div class="project-image"><img src="poultry.png" data-fallback="https://digvijay990.github.io/portfolio/poultry.png" alt="Poultry disease detection project" loading="lazy"></div>
-            <div class="project-body"><div class="project-main">
-              <div class="project-category">Computer vision · Award-winning project</div>
-              <h3>Poultry Disease Detection</h3>
-              <p>Built image classification models to identify healthy poultry and three disease categories from fecal images. Developed a Streamlit interface for image uploads and camera-based prediction.</p>
-              <div class="outcome">93% reported classification accuracy · 5,000+ images · INNOVATE 2025 First Prize</div>
-              <div class="tags"><span class="tag">CNN</span><span class="tag">ResNet50</span><span class="tag">YOLOv8</span><span class="tag">PyTorch</span><span class="tag">Streamlit</span></div>
-            </div><div class="project-actions"><a class="text-link" href="https://github.com/digvijay990/Poultry_Farm-Disease-detection-Using-CNN" target="_blank" rel="noopener">View repository ↗</a></div></div>
-          </article>
-          <article class="project featured" data-categories="ai analytics research">
-            <div class="project-visual visual-rain"><div><strong>60 → 30 → 15</strong><small>Minute-scale rainfall estimation · schematic</small></div><div class="rain-grid" aria-hidden="true"><i style="height:20%"></i><i style="height:42%"></i><i style="height:100%"></i><i style="height:70%"></i><i style="height:36%"></i><i style="height:18%"></i></div></div>
-            <div class="project-body"><div class="project-main">
-              <div class="project-category">Applied research · Hydrology</div>
-              <h3>Rainfall Disaggregation &amp; IDF Curves</h3>
-              <p>Developed a hierarchical ANN workflow using Hyderabad hourly rainfall data from 1971–2013. Applied temporal features, transfer learning and rainfall conservation to estimate 30- and 15-minute rainfall for drainage analysis.</p>
-              <div class="outcome">Compared ANN, Random Forest and XGBoost; generated Intensity–Duration–Frequency curves.</div>
-              <div class="tags"><span class="tag">ANN</span><span class="tag">XGBoost</span><span class="tag">Time series</span><span class="tag">Transfer learning</span><span class="tag">Python</span></div>
-            </div><div class="project-actions"><a class="text-link" href="#research">Related research ↘</a></div></div>
-          </article>
-          <article class="project featured" data-categories="analytics">
-            <div class="project-visual visual-bi"><div><strong>Sales<br>Analytics</strong><small>Interactive reporting · schematic</small></div><div class="bars" aria-hidden="true"><i style="height:36%"></i><i style="height:66%"></i><i style="height:48%"></i><i style="height:84%"></i><i style="height:72%"></i></div></div>
-            <div class="project-body"><div class="project-main">
-              <div class="project-category">Business intelligence · Power BI</div>
-              <h3>Sales &amp; Business Intelligence Dashboards</h3>
-              <p>Created interactive sales and operational dashboards using Power Query, data modelling, DAX measures, relationships and SQL integration to analyse performance, trends and key business indicators.</p>
-              <div class="outcome">KPI views, filters, slicers, drill-down and drill-through for exploratory reporting.</div>
-              <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">SQL</span><span class="tag">Data modelling</span></div>
-            </div></div>
-          </article>
-          <article class="project" data-categories="ai analytics">
-            <div class="project-image"><img src="house.png" data-fallback="https://digvijay990.github.io/portfolio/house.png" alt="Mumbai property price prediction project" loading="lazy"></div>
-            <div class="project-body"><div class="project-main">
-              <div class="project-category">Predictive analytics · Award-winning project</div>
-              <h3>Mumbai House Price Prediction</h3>
-              <p>Analysed real estate data and engineered features for location, property size and other characteristics. Compared regression models using R², MAE and RMSE.</p>
-              <div class="outcome">R² of 0.89 on validation data · INNOVATE 2024 First Prize</div>
-              <div class="tags"><span class="tag">Regression</span><span class="tag">XGBoost</span><span class="tag">Random Forest</span><span class="tag">Scikit-learn</span><span class="tag">EDA</span></div>
-            </div><div class="project-actions"><a class="text-link" href="https://github.com/digvijay990/Mumbai-House-Price-Prediction" target="_blank" rel="noopener">View repository ↗</a></div></div>
-          </article>
-          <article class="project" data-categories="ai vision research">
-            <div class="project-image"><img src="teeth.png" data-fallback="https://digvijay990.github.io/portfolio/teeth.png" alt="Skeletal malocclusion classification research" loading="lazy"></div>
-            <div class="project-body"><div class="project-main">
-              <div class="project-category">Computer vision · IEEE research</div>
-              <h3>Skeletal Malocclusion Detection</h3>
-              <p>Developed a convolutional neural network to classify skeletal malocclusion into Class I, Class II and Class III as part of academic orthodontic image research.</p>
-              <div class="outcome">Contributed to an IEEE publication on CNN-based malocclusion classification.</div>
-              <div class="tags"><span class="tag">CNN</span><span class="tag">Deep learning</span><span class="tag">Classification</span><span class="tag">Image analysis</span></div>
-            </div><div class="project-actions"><a class="text-link" href="https://github.com/digvijay990/Skeletal-maclussion-Detection-Using-fingerprints-" target="_blank" rel="noopener">Project repository ↗</a><a class="text-link" href="#research">Research ↘</a></div></div>
-          </article>
-          <article class="project" data-categories="ai vision research">
-            <div class="project-image"><img src="blood.png" data-fallback="https://digvijay990.github.io/portfolio/blood.png" alt="Fingerprint pattern analysis project" loading="lazy"></div>
-            <div class="project-body"><div class="project-main">
-              <div class="project-category">Exploratory academic research</div>
-              <h3>Blood Group Detection from Fingerprint Patterns</h3>
-              <p>Explored fingerprint features using supervised classification, including Logistic Regression, Decision Tree and SVM. This was an academic feasibility study, not a clinically validated blood-typing method.</p>
-              <div class="outcome">1,200+ images · 78% reported accuracy in exploratory testing</div>
-              <div class="tags"><span class="tag">SVM</span><span class="tag">Logistic Regression</span><span class="tag">Decision Tree</span><span class="tag">Python</span></div>
-            </div><div class="project-actions"><a class="text-link" href="https://github.com/digvijay990/Blood-Group-Detection-using-ML" target="_blank" rel="noopener">View repository ↗</a></div></div>
-          </article>
-          <article class="project" data-categories="ai analytics">
-            <div class="project-body"><div class="project-main">
-              <div class="project-category">Classification · Internship project</div>
-              <h3>Credit Card Fraud Detection</h3>
-              <p>Explored transaction data, preprocessing and classification approaches to identify potentially fraudulent transactions. Compared supervised models with classification metrics and confusion matrices.</p>
-              <div class="tags"><span class="tag">PCA</span><span class="tag">Logistic Regression</span><span class="tag">Random Forest</span><span class="tag">XGBoost</span><span class="tag">Scikit-learn</span></div>
-            </div></div>
-          </article>
-          <article class="project" data-categories="ai analytics research">
-            <div class="project-body"><div class="project-main">
-              <div class="project-category">Time-series ML · In progress</div>
-              <h3>Forex Market Direction Modelling</h3>
-              <p>Experimental notebook project investigating short-horizon price direction across currency pairs. Focused on time-aware validation, leakage prevention and volatility-adjusted target design using historical data.</p>
-              <div class="tags"><span class="tag">Time series</span><span class="tag">Python</span><span class="tag">Feature engineering</span><span class="tag">Jupyter</span></div>
-            </div></div>
-          </article>
-          <article class="project" data-categories="development">
-            <div class="project-body"><div class="project-main">
-              <div class="project-category">Software development</div>
-              <h3>Personal Portfolio Website</h3>
-              <p>Designed, built and deployed a responsive personal portfolio on GitHub Pages to communicate technical skills, research, projects and professional experience.</p>
-              <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div>
-            </div><div class="project-actions"><a class="text-link" href="#home">View portfolio ↑</a></div></div>
-          </article>
-          <article class="project" data-categories="development">
-            <div class="project-body"><div class="project-main">
-              <div class="project-category">Programming fundamentals</div>
-              <h3>Python Projects &amp; Practice</h3>
-              <p>A collection of Python programs and exercises developed to strengthen programming, problem solving, data structures and core software engineering fundamentals.</p>
-              <div class="tags"><span class="tag">Python</span><span class="tag">OOP</span><span class="tag">Problem solving</span><span class="tag">Git</span></div>
-            </div><div class="project-actions"><a class="text-link" href="https://github.com/digvijay990/python_projects" target="_blank" rel="noopener">View repository ↗</a></div></div>
-          </article>
-        </div>
-        <div style="margin-top:23px"><a class="button outline" href="https://github.com/digvijay990" target="_blank" rel="noopener">Explore my GitHub <span aria-hidden="true">↗</span></a></div>
-      </div>
-    </section>
+            <a href="Digvijay_Resume.pdf"
+               target="_blank"
+               rel="noopener"
+               class="button button-outline nav-resume">
 
-    <section class="section" id="skills">
-      <div class="wrap">
-        <div class="section-head"><div><div class="eyebrow">Technical toolkit</div><h2>Skills &amp; technologies</h2></div><p>Tools I have used or studied across model development, analytics and deployment.</p></div>
-        <div class="skills-grid">
-          <article class="skill-card"><h3>Programming &amp; databases</h3><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">C</span><span class="tag">C++</span><span class="tag">JavaScript</span><span class="tag">HTML/CSS</span><span class="tag">MySQL</span><span class="tag">MongoDB</span></div></article>
-          <article class="skill-card"><h3>Machine learning</h3><div class="tags"><span class="tag">Scikit-learn</span><span class="tag">Regression</span><span class="tag">Classification</span><span class="tag">Supervised learning</span><span class="tag">Unsupervised learning</span><span class="tag">Random Forest</span><span class="tag">XGBoost</span><span class="tag">SVM</span></div></article>
-          <article class="skill-card"><h3>Deep learning &amp; computer vision</h3><div class="tags"><span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">PyTorch</span><span class="tag">CNN</span><span class="tag">ANN</span><span class="tag">RNN</span><span class="tag">LSTM</span><span class="tag">YOLOv8</span><span class="tag">Transfer learning</span></div></article>
-          <article class="skill-card"><h3>Data science &amp; analysis</h3><div class="tags"><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">EDA</span><span class="tag">Data cleaning</span><span class="tag">Feature engineering</span><span class="tag">Data transformation</span><span class="tag">Outlier detection</span><span class="tag">Missing values</span><span class="tag">Statistical analysis</span><span class="tag">Time series</span><span class="tag">Trend analysis</span></div></article>
-          <article class="skill-card"><h3>Business intelligence</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">Power Query</span><span class="tag">DAX</span><span class="tag">KPI dashboards</span><span class="tag">Data modelling</span><span class="tag">Data relationships</span><span class="tag">Measures &amp; calculated columns</span><span class="tag">Drill-through &amp; drill-down</span><span class="tag">Slicers &amp; filters</span><span class="tag">SQL integration</span></div></article>
-          <article class="skill-card"><h3>Visualisation &amp; evaluation</h3><div class="tags"><span class="tag">Matplotlib</span><span class="tag">Seaborn</span><span class="tag">Tableau</span><span class="tag">Excel</span><span class="tag">Interactive dashboards</span><span class="tag">Confusion matrix</span><span class="tag">Precision</span><span class="tag">Recall</span><span class="tag">F1-score</span><span class="tag">R²</span><span class="tag">MAE</span><span class="tag">RMSE</span></div></article>
-          <article class="skill-card"><h3>Deployment &amp; cloud</h3><div class="tags"><span class="tag">Docker</span><span class="tag">Streamlit</span><span class="tag">Flask</span><span class="tag">AWS EC2</span><span class="tag">AWS S3</span><span class="tag">Google Cloud</span><span class="tag">API integration</span></div></article>
-          <article class="skill-card"><h3>Developer tools &amp; workflow</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Jupyter Notebook</span><span class="tag">ETL pipelines</span><span class="tag">Agile development</span></div></article>
-        </div>
-      </div>
-    </section>
+                Resume
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
 
-    <section class="section" id="experience">
-      <div class="wrap">
-        <div class="section-head"><div><div class="eyebrow">Professional background</div><h2>Experience &amp; education</h2></div><p>Technical experience, academic development and hands-on business coordination.</p></div>
-        <div class="career-grid">
-          <article class="card">
-            <h3>Professional experience</h3>
-            <div class="timeline">
-              <div class="timeline-item"><h4>Data Science Intern</h4><div class="meta">SkillFied Mentor · Jun–Jul 2025</div><ul class="bullets"><li>Cleaned, explored and preprocessed data using Python, Pandas and NumPy.</li><li>Engineered features and built models with Random Forest, XGBoost and Logistic Regression.</li><li>Evaluated and compared model performance across classification and regression tasks.</li></ul><a class="text-link" href="skillfieldmetro_certificate.pdf" target="_blank" rel="noopener">View internship certificate ↗</a></div>
-              <div class="timeline-item"><h4>Occasional Business Support</h4><div class="meta">Family poultry business</div><ul class="bullets"><li>Supported operational planning, business correspondence and stakeholder communication.</li><li>Assisted with employee coordination, import/export discussions and ideas for operational efficiency.</li></ul></div>
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+
+        <section id="home" class="hero">
+
+            <div class="container">
+
+                <div class="hero-grid">
+
+                    <div class="hero-content">
+
+                        <div class="section-label">
+                            Computer Engineering | Applied AI
+                        </div>
+
+                        <h1 class="hero-name">
+                            Digvijay R. Borse
+                        </h1>
+
+                        <h2 class="hero-role">
+
+                            AI & Machine Learning |
+                            Data Analytics |
+                            Business Intelligence
+
+                        </h2>
+
+                        <p class="hero-description">
+
+                            Computer Engineering graduate and incoming
+                            MSc Computing (Artificial Intelligence)
+                            student at Dublin City University.
+
+                            Passionate about building intelligent,
+                            data-driven solutions through machine learning,
+                            computer vision, predictive analytics and
+                            business intelligence.
+
+                        </p>
+
+                        <div class="button-group">
+
+                            <a href="#projects"
+                               class="button button-primary">
+
+                                Explore My Work
+                                <i class="fa-solid fa-arrow-down"></i>
+
+                            </a>
+
+                            <a href="Digvijay_Resume.pdf"
+                               class="button button-outline"
+                               download>
+
+                                <i class="fa-solid fa-download"></i>
+                                Download Resume
+
+                            </a>
+
+                        </div>
+
+                        <div class="hero-socials">
+
+                            <span>
+                                <i class="fa-solid fa-location-dot"></i>
+                                Dublin, Ireland — From January 2027
+                            </span>
+
+                            <a href="https://github.com/digvijay990"
+                               target="_blank"
+                               rel="noopener">
+
+                                <i class="fa-brands fa-github"></i>
+                                GitHub
+
+                            </a>
+
+                            <a href="https://www.linkedin.com/in/digvijay-borse-41481b259"
+                               target="_blank"
+                               rel="noopener">
+
+                                <i class="fa-brands fa-linkedin"></i>
+                                LinkedIn
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="profile-card">
+
+                        <img src="photo11.png"
+                             alt="Digvijay R. Borse">
+
+                        <div class="profile-caption">
+
+                            <strong>Digvijay R. Borse</strong>
+                            <span>AI & Data Professional</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="highlights">
+
+                    <div class="highlight">
+
+                        <strong>2×</strong>
+
+                        <span>
+                            First Prize Winner
+                            <br>
+                            INNOVATE 2024 & 2025
+                        </span>
+
+                    </div>
+
+                    <div class="highlight">
+
+                        <strong>IEEE</strong>
+
+                        <span>
+                            Published Researcher
+                            <br>
+                            Machine Learning & Computer Vision
+                        </span>
+
+                    </div>
+
+                    <div class="highlight">
+
+                        <strong>10</strong>
+
+                        <span>
+                            Technical Projects
+                            <br>
+                            AI, ML & Data Analytics
+                        </span>
+
+                    </div>
+
+                </div>
+
             </div>
-          </article>
-          <article class="card">
-            <h3>Education</h3>
-            <div class="timeline">
-              <div class="timeline-item"><h4>Dublin City University, Ireland</h4><div class="meta">Starting January 2027</div><p>MSc Computing (Artificial Intelligence)</p></div>
-              <div class="timeline-item"><h4>Pimpri Chinchwad College of Engineering, Pune</h4><div class="meta">2022 – 2026</div><p>B.Tech in Computer Engineering</p><p><strong>CGPA:</strong> 7.15 / 10</p></div>
-              <div class="timeline-item"><h4>College activities</h4><div class="meta">PCCOE</div><p>Led a college project through completion and volunteered in event crowd management.</p></div>
+
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section id="about" class="section-border">
+
+            <div class="container">
+
+                <div class="section-label">
+                    Professional Profile
+                </div>
+
+                <h2 class="section-heading">About Me</h2>
+
+                <p class="section-description">
+                    Combining engineering, artificial intelligence and
+                    analytical thinking to solve real-world problems.
+                </p>
+
+                <div class="about-grid">
+
+                    <div class="card">
+
+                        <h3>My Background</h3>
+
+                        <p>
+
+                            I am a Computer Engineering graduate from
+                            Pimpri Chinchwad College of Engineering, Pune,
+                            with hands-on experience in Artificial Intelligence,
+                            Machine Learning, Deep Learning, Data Science
+                            and Business Intelligence.
+
+                        </p>
+
+                        <p>
+
+                            My technical experience spans agriculture,
+                            healthcare research, hydrology, real estate
+                            and business analytics. I have developed
+                            predictive models, computer vision applications
+                            and interactive dashboards using Python,
+                            SQL, Power BI and modern machine learning frameworks.
+
+                        </p>
+
+                        <p>
+
+                            I will pursue an MSc in Computing
+                            (Artificial Intelligence) at Dublin City
+                            University, Ireland, to further develop my
+                            expertise in intelligent systems and applied AI.
+
+                        </p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <h3>Areas of Expertise</h3>
+
+                        <ul class="interest-list">
+
+                            <li>
+                                <i class="fa-solid fa-brain"></i>
+                                <div>
+                                    <strong>Artificial Intelligence</strong>
+                                    <br>
+                                    Machine learning and intelligent systems.
+                                </div>
+                            </li>
+
+                            <li>
+                                <i class="fa-solid fa-eye"></i>
+                                <div>
+                                    <strong>Computer Vision</strong>
+                                    <br>
+                                    Image classification and deep learning.
+                                </div>
+                            </li>
+
+                            <li>
+                                <i class="fa-solid fa-chart-line"></i>
+                                <div>
+                                    <strong>Data Science & Analytics</strong>
+                                    <br>
+                                    Predictive modelling and statistical analysis.
+                                </div>
+                            </li>
+
+                            <li>
+                                <i class="fa-solid fa-chart-column"></i>
+                                <div>
+                                    <strong>Business Intelligence</strong>
+                                    <br>
+                                    Power BI dashboards and business insights.
+                                </div>
+                            </li>
+
+                            <li>
+                                <i class="fa-solid fa-flask"></i>
+                                <div>
+                                    <strong>Research & Development</strong>
+                                    <br>
+                                    Applied research and model evaluation.
+                                </div>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
             </div>
-          </article>
-        </div>
-      </div>
-    </section>
 
-    <section class="section" id="research">
-      <div class="wrap">
-        <div class="section-head"><div><div class="eyebrow">Academic contributions</div><h2>Research &amp; recognition</h2></div><p>Published and submitted research, competitions, and professional development.</p></div>
-        <div class="research-grid">
-          <article class="card research-card"><span class="status">IEEE · Published</span><h3>Malocclusion Detection using CNN</h3><p>Research on the use of convolutional neural networks for classifying skeletal malocclusion into Class I, II and III.</p><a class="text-link" href="https://github.com/digvijay990/Skeletal-maclussion-Detection-Using-fingerprints-" target="_blank" rel="noopener">Related project ↗</a></article>
-          <article class="card research-card"><span class="status submitted">IEEE ICCUBEA 2026 · Submitted</span><h3>Rainfall Disaggregation Using Gradient Boosting Models: A Comparative Study of XGBoost and LightGBM with Blending Approach</h3><p>Submitted to the 10th IEEE ICCUBEA 2026. Paper ID: 1928. Publication status is not yet confirmed.</p></article>
-        </div>
-        <div class="credentials">
-          <article class="card">
-            <h3>Achievements</h3>
-            <ul class="credential-list">
-              <li><span class="credential-marker" aria-hidden="true">★</span><div><strong>First Prize — INNOVATE 2025</strong><span>Poultry Farm Disease Detection using CNN and YOLOv8</span></div></li>
-              <li><span class="credential-marker" aria-hidden="true">★</span><div><strong>First Prize — INNOVATE 2024</strong><span>House Price Prediction using Machine Learning</span></div></li>
-            </ul>
-          </article>
-          <article class="card">
-            <h3>Certifications &amp; training</h3>
-            <ul class="credential-list">
-              <li><span class="credential-marker" aria-hidden="true">✓</span><div><strong>Python for Data Science and Machine Learning</strong><span>Udemy · 100 days, 50 hours</span></div></li>
-              <li><span class="credential-marker" aria-hidden="true">✓</span><div><strong>SQL for Data Analysis</strong><span>Coursera</span></div></li>
-              <li><span class="credential-marker" aria-hidden="true">✓</span><div><strong>Ed Quest Hackathon 2025</strong><span>Participation</span></div></li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
+        </section>
 
-    <section class="contact-section wrap" id="contact">
-      <div class="contact-panel">
-        <div><div class="eyebrow">Get in touch</div><h2>Let's build something meaningful.</h2><p>Interested in AI/ML, data science, analytics and business intelligence opportunities, research collaborations and graduate roles.</p>
-          <div class="actions"><a class="button primary" href="mailto:digvijayborse4@gmail.com">Email me <span aria-hidden="true">↗</span></a><a class="button outline" href="Digvijay_Resume.pdf" download>Download résumé</a></div>
-        </div>
-        <div class="contact-list">
-          <a href="mailto:digvijayborse4@gmail.com"><small>Email</small>digvijayborse4@gmail.com</a>
-          <a href="https://www.linkedin.com/in/digvijay-borse-41481b259" target="_blank" rel="noopener"><small>LinkedIn</small>Digvijay Borse ↗</a>
-          <a href="https://github.com/digvijay990" target="_blank" rel="noopener"><small>GitHub</small>github.com/digvijay990 ↗</a>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer><div class="wrap footer-row"><span>© <span id="year">2026</span> Digvijay R. Borse</span><a class="text-link" href="#home">Back to top ↑</a></div></footer>
-  <script>
-    // Mobile navigation. Close on selection, Escape, or switching to desktop.
-    const menuToggle = document.querySelector('#menuToggle');
-    const navLinks = document.querySelector('#navLinks');
-    function closeMenu(){
-      menuToggle.setAttribute('aria-expanded','false');
-      navLinks.classList.remove('open');
-    }
-    menuToggle.addEventListener('click',()=>{
-      const open=menuToggle.getAttribute('aria-expanded')!=='true';
-      menuToggle.setAttribute('aria-expanded',String(open));
-      navLinks.classList.toggle('open',open);
-    });
-    navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMenu));
-    document.addEventListener('keydown',event=>{if(event.key==='Escape'&&navLinks.classList.contains('open')){closeMenu();menuToggle.focus();}});
-    const wide=window.matchMedia('(min-width:761px)');
-    if(wide.addEventListener)wide.addEventListener('change',event=>{if(event.matches)closeMenu();});
 
-    // Project category filters: no backend or dependency required.
-    const filterButtons=[...document.querySelectorAll('[data-filter]')];
-    const projects=[...document.querySelectorAll('.project[data-categories]')];
-    const projectCount=document.querySelector('#projectCount');
-    function filter(category){
-      let visible=0;
-      projects.forEach(project=>{
-        const matches=category==='all'||project.dataset.categories.split(' ').includes(category);
-        project.hidden=!matches;
-        if(matches)visible++;
-      });
-      filterButtons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.filter===category)));
-      projectCount.textContent=visible+' '+(visible===1?'project':'projects');
-    }
-    filterButtons.forEach(button=>button.addEventListener('click',()=>filter(button.dataset.filter)));
+        <!-- ================= PROJECTS ================= -->
 
-    // Highlight the current section without hiding content on load.
-    if('IntersectionObserver' in window){
-      const navItems=[...navLinks.querySelectorAll('a')];
-      const observer=new IntersectionObserver(entries=>{
-        const visible=entries.filter(e=>e.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio);
-        if(visible.length){
-          const id=visible[0].target.id;
-          navItems.forEach(link=>{
-            if(link.hash==='#'+id)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');
-          });
+        <section id="projects" class="section-border">
+
+            <div class="container">
+
+                <div class="section-label">
+                    Technical Portfolio
+                </div>
+
+                <h2 class="section-heading">
+                    Projects & Applications
+                </h2>
+
+                <p class="section-description">
+
+                    Explore my work across artificial intelligence,
+                    computer vision, data science, business intelligence
+                    and software development.
+
+                </p>
+
+                <div class="project-filters">
+
+                    <button class="filter-button active"
+                            data-filter="all"
+                            aria-pressed="true">
+                        All Projects
+                    </button>
+
+                    <button class="filter-button"
+                            data-filter="ml"
+                            aria-pressed="false">
+                        AI & ML
+                    </button>
+
+                    <button class="filter-button"
+                            data-filter="vision"
+                            aria-pressed="false">
+                        Computer Vision
+                    </button>
+
+                    <button class="filter-button"
+                            data-filter="analytics"
+                            aria-pressed="false">
+                        Data & BI
+                    </button>
+
+                    <button class="filter-button"
+                            data-filter="research"
+                            aria-pressed="false">
+                        Research
+                    </button>
+
+                    <button class="filter-button"
+                            data-filter="development"
+                            aria-pressed="false">
+                        Development
+                    </button>
+
+                    <span class="project-count"
+                          id="projectCount"
+                          aria-live="polite"></span>
+
+                </div>
+
+                <div class="project-grid" id="projectGrid">
+
+                    <!-- Projects are generated using JavaScript. -->
+
+                </div>
+
+                <div class="button-group">
+
+                    <a href="https://github.com/digvijay990"
+                       class="button button-outline"
+                       target="_blank"
+                       rel="noopener">
+
+                        <i class="fa-brands fa-github"></i>
+                        Explore My GitHub
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TECHNICAL SKILLS ================= -->
+
+        <section id="skills" class="section-border">
+
+            <div class="container">
+
+                <div class="section-label">
+                    Technical Expertise
+                </div>
+
+                <h2 class="section-heading">
+                    Skills & Technologies
+                </h2>
+
+                <p class="section-description">
+
+                    Technologies, frameworks and analytical tools
+                    I have used or studied across my academic and
+                    technical projects.
+
+                </p>
+
+                <div class="skills-grid" id="skillsGrid"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= EXPERIENCE ================= -->
+
+        <section id="experience" class="section-border">
+
+            <div class="container">
+
+                <div class="section-label">
+                    Professional Journey
+                </div>
+
+                <h2 class="section-heading">
+                    Experience & Education
+                </h2>
+
+                <div class="career-grid">
+
+                    <div class="card">
+
+                        <h3>
+                            <i class="fa-solid fa-briefcase"></i>
+                            Professional Experience
+                        </h3>
+
+                        <div class="timeline">
+
+                            <div class="timeline-item">
+
+                                <h4>Data Science Intern</h4>
+
+                                <div class="timeline-meta">
+                                    SkillFied Mentor | June – July 2025
+                                </div>
+
+                                <ul>
+
+                                    <li>
+                                        Performed data cleaning, preprocessing,
+                                        exploratory data analysis and feature
+                                        engineering using Python.
+                                    </li>
+
+                                    <li>
+                                        Developed and evaluated supervised
+                                        machine learning models using
+                                        Scikit-learn.
+                                    </li>
+
+                                    <li>
+                                        Worked with Logistic Regression,
+                                        Random Forest and XGBoost.
+                                    </li>
+
+                                    <li>
+                                        Compared classification and
+                                        regression performance metrics.
+                                    </li>
+
+                                </ul>
+
+                                <a href="skillfieldmetro_certificate.pdf"
+                                   target="_blank"
+                                   rel="noopener"
+                                   class="text-link">
+
+                                    View Internship Certificate
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                                </a>
+
+                            </div>
+
+                            <div class="timeline-item">
+
+                                <h4>Business Support & Coordination</h4>
+
+                                <div class="timeline-meta">
+                                    Family Poultry Business
+                                </div>
+
+                                <ul>
+
+                                    <li>
+                                        Supported business operations,
+                                        communication and operational planning.
+                                    </li>
+
+                                    <li>
+                                        Assisted with employee coordination
+                                        and stakeholder communication.
+                                    </li>
+
+                                    <li>
+                                        Participated in discussions about
+                                        operational efficiency and
+                                        business development.
+                                    </li>
+
+                                </ul>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="card">
+
+                        <h3>
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            Education
+                        </h3>
+
+                        <div class="timeline">
+
+                            <div class="timeline-item">
+
+                                <h4>Dublin City University</h4>
+
+                                <div class="timeline-meta">
+                                    Dublin, Ireland | Starting January 2027
+                                </div>
+
+                                <p>
+                                    MSc Computing
+                                    (Artificial Intelligence)
+                                </p>
+
+                            </div>
+
+                            <div class="timeline-item">
+
+                                <h4>
+                                    Pimpri Chinchwad College of Engineering
+                                </h4>
+
+                                <div class="timeline-meta">
+                                    Pune, India | 2022 – 2026
+                                </div>
+
+                                <p>B.Tech in Computer Engineering</p>
+
+                                <p><strong>CGPA: 7.15 / 10</strong></p>
+
+                            </div>
+
+                            <div class="timeline-item">
+
+                                <h4>Sharad Pawar Public School</h4>
+
+                                <div class="timeline-meta">
+                                    CBSE | 2022
+                                </div>
+
+                                <p>
+                                    Higher Secondary Education
+                                    — 72%
+                                </p>
+
+                            </div>
+
+                            <div class="timeline-item">
+
+                                <h4>Sharad Pawar Public School</h4>
+
+                                <div class="timeline-meta">
+                                    CBSE | 2020
+                                </div>
+
+                                <p>
+                                    Secondary Education — 79%
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= RESEARCH ================= -->
+
+        <section id="research" class="section-border">
+
+            <div class="container">
+
+                <div class="section-label">
+                    Academic Contributions
+                </div>
+
+                <h2 class="section-heading">
+                    Research & Publications
+                </h2>
+
+                <p class="section-description">
+
+                    Research contributions focused on applying
+                    machine learning and deep learning to
+                    practical engineering problems.
+
+                </p>
+
+                <div class="research-grid">
+
+                    <div class="card">
+
+                        <span class="status">
+                            IEEE Published
+                        </span>
+
+                        <h3>
+                            Malocclusion Detection Using CNN
+                        </h3>
+
+                        <p>
+
+                            Research focused on using convolutional
+                            neural networks to classify skeletal
+                            malocclusion into Class I, Class II
+                            and Class III.
+
+                        </p>
+
+                        <div class="tags">
+
+                            <span class="tag">CNN</span>
+                            <span class="tag">Deep Learning</span>
+                            <span class="tag">Computer Vision</span>
+                            <span class="tag">Healthcare Research</span>
+
+                        </div>
+
+                        <a href="https://github.com/digvijay990/Skeletal-maclussion-Detection-Using-fingerprints-"
+                           target="_blank"
+                           rel="noopener"
+                           class="text-link">
+
+                            Related Project
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                        </a>
+
+                    </div>
+
+                    <div class="card">
+
+                        <span class="status status-submitted">
+                            IEEE ICCUBEA 2026 — Submitted
+                        </span>
+
+                        <h3>
+
+                            Rainfall Disaggregation Using Gradient
+                            Boosting Models: A Comparative Study
+                            of XGBoost and LightGBM with Blending Approach
+
+                        </h3>
+
+                        <p>
+
+                            Research investigating rainfall
+                            disaggregation using gradient boosting
+                            models and comparative machine learning
+                            techniques.
+
+                        </p>
+
+                        <p>
+
+                            Submitted to the 10th IEEE ICCUBEA 2026.
+                            Paper ID: 1928.
+
+                        </p>
+
+                        <div class="tags">
+
+                            <span class="tag">XGBoost</span>
+                            <span class="tag">LightGBM</span>
+                            <span class="tag">Time Series</span>
+                            <span class="tag">Hydrology</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ACHIEVEMENTS ================= -->
+
+        <section id="achievements" class="section-border">
+
+            <div class="container">
+
+                <div class="section-label">
+                    Professional Development
+                </div>
+
+                <h2 class="section-heading">
+                    Achievements & Certifications
+                </h2>
+
+                <div class="achievement-grid">
+
+                    <div class="card">
+
+                        <h3>Awards & Recognition</h3>
+
+                        <div class="achievement-item">
+
+                            <div class="achievement-icon">
+                                <i class="fa-solid fa-trophy"></i>
+                            </div>
+
+                            <div>
+
+                                <h4>First Prize — INNOVATE 2025</h4>
+
+                                <p>
+                                    Poultry Farm Disease Detection
+                                    using CNN and YOLOv8.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="achievement-item">
+
+                            <div class="achievement-icon">
+                                <i class="fa-solid fa-trophy"></i>
+                            </div>
+
+                            <div>
+
+                                <h4>First Prize — INNOVATE 2024</h4>
+
+                                <p>
+                                    House Price Prediction
+                                    using Machine Learning.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="achievement-item">
+
+                            <div class="achievement-icon">
+                                <i class="fa-solid fa-file-lines"></i>
+                            </div>
+
+                            <div>
+
+                                <h4>IEEE Research Publication</h4>
+
+                                <p>
+                                    CNN-based skeletal malocclusion
+                                    classification research.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="card">
+
+                        <h3>Certifications & Training</h3>
+
+                        <div class="achievement-item">
+
+                            <div class="achievement-icon">
+                                <i class="fa-solid fa-certificate"></i>
+                            </div>
+
+                            <div>
+
+                                <h4>
+                                    Python for Data Science and Machine Learning
+                                </h4>
+
+                                <p>Udemy — 100 Days, 50 Hours</p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="achievement-item">
+
+                            <div class="achievement-icon">
+                                <i class="fa-solid fa-database"></i>
+                            </div>
+
+                            <div>
+
+                                <h4>SQL for Data Analysis</h4>
+
+                                <p>Coursera</p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="achievement-item">
+
+                            <div class="achievement-icon">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+
+                            <div>
+
+                                <h4>Ed Quest Hackathon 2025</h4>
+
+                                <p>Hackathon Participation</p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="achievement-item">
+
+                            <div class="achievement-icon">
+                                <i class="fa-solid fa-certificate"></i>
+                            </div>
+
+                            <div>
+
+                                <h4>Data Science Internship</h4>
+
+                                <p>SkillFied Mentor</p>
+
+                                <a href="skillfieldmetro_certificate.pdf"
+                                   target="_blank"
+                                   rel="noopener"
+                                   class="text-link">
+
+                                    View Certificate
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONTACT ================= -->
+
+        <section id="contact">
+
+            <div class="container">
+
+                <div class="contact-panel">
+
+                    <div>
+
+                        <div class="section-label">
+                            Contact Me
+                        </div>
+
+                        <h2>Let's Build Something Meaningful.</h2>
+
+                        <p>
+
+                            I am interested in graduate roles,
+                            internships, research collaborations
+                            and professional opportunities in
+                            Artificial Intelligence, Machine Learning,
+                            Data Science and Business Intelligence.
+
+                        </p>
+
+                        <div class="button-group">
+
+                            <a href="mailto:digvijayborse4@gmail.com"
+                               class="button button-primary">
+
+                                <i class="fa-solid fa-envelope"></i>
+                                Get In Touch
+
+                            </a>
+
+                            <a href="Digvijay_Resume.pdf"
+                               download
+                               class="button button-outline">
+
+                                Download Resume
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="contact-details">
+
+                        <a href="mailto:digvijayborse4@gmail.com">
+
+                            <small>Email</small>
+
+                            <i class="fa-solid fa-envelope"></i>
+                            digvijayborse4@gmail.com
+
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/digvijay-borse-41481b259"
+                           target="_blank"
+                           rel="noopener">
+
+                            <small>LinkedIn</small>
+
+                            <i class="fa-brands fa-linkedin"></i>
+                            Digvijay Borse
+
+                        </a>
+
+                        <a href="https://github.com/digvijay990"
+                           target="_blank"
+                           rel="noopener">
+
+                            <small>GitHub</small>
+
+                            <i class="fa-brands fa-github"></i>
+                            github.com/digvijay990
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="container footer-content">
+
+            <span>
+                &copy; <span id="year"></span>
+                Digvijay R. Borse. All Rights Reserved.
+            </span>
+
+            <span>
+                Designed & Developed by Digvijay R. Borse
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <button id="backToTop" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+
+        // ================= PROJECT DATA =================
+
+        const projects = [
+
+            {
+                title: "Poultry Farm Disease Detection",
+                category: "Computer Vision | Award-Winning Project",
+                filters: ["ml", "vision"],
+                image: "poultry.png",
+                icon: "fa-solid fa-eye",
+
+                description:
+                    "Developed a computer vision system to classify " +
+                    "healthy poultry and diseases including Coccidiosis, " +
+                    "Salmonella and Newcastle Disease using fecal images. " +
+                    "Implemented an interactive Streamlit application " +
+                    "for image-based and real-time prediction.",
+
+                result:
+                    "93% reported classification accuracy | " +
+                    "5,000+ images | INNOVATE 2025 First Prize",
+
+                technologies: [
+                    "Python", "CNN", "ResNet50", "YOLOv8",
+                    "PyTorch", "Streamlit", "Transfer Learning"
+                ],
+
+                link:
+                    "https://github.com/digvijay990/Poultry_Farm-Disease-detection-Using-CNN",
+
+                featured: true
+            },
+
+            {
+                title: "Rainfall Disaggregation & IDF Curve Generation",
+                category: "Machine Learning | Applied Research",
+                filters: ["ml", "analytics", "research"],
+                icon: "fa-solid fa-cloud-rain",
+
+                description:
+                    "Developed a hierarchical ANN-based rainfall " +
+                    "disaggregation model using Hyderabad hourly " +
+                    "rainfall data from 1971–2013. Applied temporal " +
+                    "feature engineering, transfer learning and rainfall " +
+                    "conservation to estimate 30-minute and 15-minute rainfall.",
+
+                result:
+                    "Generated Intensity-Duration-Frequency curves " +
+                    "for urban drainage analysis.",
+
+                technologies: [
+                    "ANN", "XGBoost", "Random Forest",
+                    "Time Series Analysis", "TensorFlow",
+                    "Transfer Learning", "Python"
+                ],
+
+                featured: true
+            },
+
+            {
+                title: "Power BI Sales & Business Analytics",
+                category: "Business Intelligence | Data Analytics",
+                filters: ["analytics"],
+                icon: "fa-solid fa-chart-column",
+
+                description:
+                    "Developed interactive sales and business dashboards " +
+                    "to analyse revenue, performance trends and key " +
+                    "business metrics. Used Power Query, DAX and data " +
+                    "modelling to transform raw data into meaningful insights.",
+
+                result:
+                    "Interactive KPI dashboards, drill-through, " +
+                    "drill-down, slicers and dynamic reporting.",
+
+                technologies: [
+                    "Power BI", "Power Query", "DAX",
+                    "SQL", "Data Modelling", "KPI Dashboards",
+                    "Data Visualisation"
+                ],
+
+                featured: true
+            },
+
+            {
+                title: "Mumbai House Price Prediction",
+                category: "Predictive Analytics | Award-Winning Project",
+                filters: ["ml", "analytics"],
+                image: "house.png",
+                icon: "fa-solid fa-house",
+
+                description:
+                    "Developed machine learning regression models " +
+                    "to predict property prices in Mumbai. Performed " +
+                    "exploratory data analysis, data cleaning and " +
+                    "feature engineering using real estate datasets.",
+
+                result:
+                    "R-squared of 0.89 on validation data | " +
+                    "INNOVATE 2024 First Prize.",
+
+                technologies: [
+                    "Python", "Regression", "XGBoost",
+                    "Random Forest", "Scikit-learn",
+                    "Pandas", "EDA"
+                ],
+
+                link:
+                    "https://github.com/digvijay990/Mumbai-House-Price-Prediction"
+            },
+
+            {
+                title: "Skeletal Malocclusion Detection",
+                category: "Computer Vision | IEEE Research",
+                filters: ["ml", "vision", "research"],
+                image: "teeth.png",
+                icon: "fa-solid fa-tooth",
+
+                description:
+                    "Applied convolutional neural networks to classify " +
+                    "skeletal malocclusion into Class I, Class II and " +
+                    "Class III as part of academic orthodontic image research.",
+
+                result: "Contributed to an IEEE research publication.",
+
+                technologies: [
+                    "CNN", "Deep Learning", "Computer Vision",
+                    "Image Classification", "Python"
+                ],
+
+                link:
+                    "https://github.com/digvijay990/Skeletal-maclussion-Detection-Using-fingerprints-"
+            },
+
+            {
+                title: "Blood Group Detection Using Fingerprints",
+                category: "Machine Learning | Exploratory Research",
+                filters: ["ml", "vision", "research"],
+                image: "blood.png",
+                icon: "fa-solid fa-fingerprint",
+
+                description:
+                    "Explored fingerprint-based blood group classification " +
+                    "using supervised machine learning techniques. " +
+                    "Conducted an academic feasibility study using " +
+                    "fingerprint data. This approach is not clinically validated.",
+
+                result:
+                    "1,200+ images | 78% reported exploratory accuracy.",
+
+                technologies: [
+                    "Python", "SVM", "Logistic Regression",
+                    "Decision Tree", "Classification"
+                ],
+
+                link:
+                    "https://github.com/digvijay990/Blood-Group-Detection-using-ML"
+            },
+
+            {
+                title: "Credit Card Fraud Detection",
+                category: "Data Science | Internship Project",
+                filters: ["ml", "analytics"],
+                icon: "fa-solid fa-shield-halved",
+
+                description:
+                    "Developed and evaluated supervised machine learning " +
+                    "approaches to identify potentially fraudulent " +
+                    "credit card transactions using historical transaction data.",
+
+                technologies: [
+                    "Python", "PCA", "Logistic Regression",
+                    "Random Forest", "XGBoost",
+                    "Confusion Matrix", "Scikit-learn"
+                ]
+            },
+
+            {
+                title: "Forex Market Direction Modelling",
+                category: "Time Series Machine Learning | In Progress",
+                filters: ["ml", "analytics", "research"],
+                icon: "fa-solid fa-chart-line",
+
+                description:
+                    "Experimental machine learning project investigating " +
+                    "short-horizon price direction across multiple currency " +
+                    "pairs using historical data, temporal features and " +
+                    "leakage-safe chronological validation.",
+
+                technologies: [
+                    "Python", "Time Series",
+                    "Feature Engineering", "Machine Learning",
+                    "Jupyter Notebook"
+                ]
+            },
+
+            {
+                title: "Personal Portfolio Website",
+                category: "Web Development",
+                filters: ["development"],
+                icon: "fa-solid fa-laptop-code",
+
+                description:
+                    "Designed and developed a responsive professional " +
+                    "portfolio website to showcase technical skills, " +
+                    "research, academic achievements, professional " +
+                    "experience and personal projects.",
+
+                technologies: [
+                    "HTML", "CSS", "JavaScript",
+                    "Responsive Design", "GitHub Pages"
+                ],
+
+                link: "https://digvijay990.github.io/portfolio/"
+            },
+
+            {
+                title: "Python Projects & Programming Practice",
+                category: "Programming | Software Development",
+                filters: ["development"],
+                image: "python.png",
+                icon: "fa-brands fa-python",
+
+                description:
+                    "A collection of Python projects and programming " +
+                    "exercises focused on strengthening object-oriented " +
+                    "programming, problem-solving and software " +
+                    "engineering fundamentals.",
+
+                technologies: [
+                    "Python", "OOP", "Data Structures",
+                    "Problem Solving", "Git"
+                ],
+
+                link:
+                    "https://github.com/digvijay990/python_projects"
+            }
+
+        ];
+
+
+        // ================= SKILLS DATA =================
+
+        const skills = [
+
+            {
+                title: "Programming & Databases",
+                icon: "fa-solid fa-code",
+                items: [
+                    "Python", "SQL", "C", "C++",
+                    "JavaScript", "HTML", "CSS",
+                    "MySQL", "MongoDB"
+                ]
+            },
+
+            {
+                title: "Machine Learning",
+                icon: "fa-solid fa-brain",
+                items: [
+                    "Supervised Learning",
+                    "Unsupervised Learning",
+                    "Regression",
+                    "Classification",
+                    "Random Forest",
+                    "XGBoost",
+                    "SVM",
+                    "Scikit-learn"
+                ]
+            },
+
+            {
+                title: "Deep Learning & Computer Vision",
+                icon: "fa-solid fa-eye",
+                items: [
+                    "CNN", "ANN", "RNN", "LSTM",
+                    "TensorFlow", "Keras", "PyTorch",
+                    "YOLOv8", "ResNet50", "Transfer Learning"
+                ]
+            },
+
+            {
+                title: "Data Analysis & Processing",
+                icon: "fa-solid fa-chart-line",
+                items: [
+                    "Pandas", "NumPy",
+                    "Exploratory Data Analysis",
+                    "Data Cleaning",
+                    "Data Transformation",
+                    "Feature Engineering",
+                    "Missing Value Handling",
+                    "Outlier Detection",
+                    "Statistical Analysis",
+                    "Time Series Analysis",
+                    "Trend Analysis"
+                ]
+            },
+
+            {
+                title: "Business Intelligence",
+                icon: "fa-solid fa-chart-column",
+                items: [
+                    "Power BI", "Power Query",
+                    "DAX", "Data Modelling",
+                    "Data Relationships",
+                    "KPI Dashboards",
+                    "Calculated Columns",
+                    "Measures", "Drill-through",
+                    "Drill-down", "Slicers",
+                    "Filters", "SQL Integration"
+                ]
+            },
+
+            {
+                title: "Data Visualisation & Model Evaluation",
+                icon: "fa-solid fa-chart-pie",
+                items: [
+                    "Matplotlib", "Seaborn",
+                    "Tableau", "Microsoft Excel",
+                    "Interactive Dashboards",
+                    "Confusion Matrix", "Accuracy",
+                    "Precision", "Recall",
+                    "F1 Score", "R-squared",
+                    "MAE", "RMSE"
+                ]
+            },
+
+            {
+                title: "Cloud & Model Deployment",
+                icon: "fa-solid fa-cloud",
+                items: [
+                    "Docker", "Streamlit", "Flask",
+                    "AWS EC2", "AWS S3", "Google Cloud",
+                    "API Integration"
+                ]
+            },
+
+            {
+                title: "Development Tools & Practices",
+                icon: "fa-solid fa-screwdriver-wrench",
+                items: [
+                    "Git", "GitHub", "Jupyter Notebook",
+                    "ETL Pipelines", "Agile Development"
+                ]
+            }
+
+        ];
+
+
+        // ================= DISPLAY PROJECTS =================
+
+        const projectGrid = document.getElementById("projectGrid");
+
+        projects.forEach(project => {
+
+            const card = document.createElement("article");
+
+            card.className =
+                "project-card" + (project.featured ? " featured" : "");
+
+            card.dataset.categories = project.filters.join(" ");
+
+            const visual = project.image
+
+                ? `
+                    <img src="${project.image}"
+                         alt="${project.title}"
+                         class="project-image"
+                         loading="lazy">
+                  `
+
+                : `
+                    <div class="project-placeholder" aria-hidden="true">
+                        <i class="${project.icon}"></i>
+                    </div>
+                  `;
+
+            card.innerHTML = `
+
+                ${visual}
+
+                <div class="project-body">
+
+                    <div class="project-category">
+                        ${project.category}
+                    </div>
+
+                    <h3 class="project-title">
+                        ${project.title}
+                    </h3>
+
+                    <p class="project-description">
+                        ${project.description}
+                    </p>
+
+                    ${project.result
+                        ? `<div class="project-result">
+                               ${project.result}
+                           </div>`
+                        : ""
+                    }
+
+                    <div class="tags">
+
+                        ${project.technologies.map(technology =>
+                            `<span class="tag">${technology}</span>`
+                        ).join("")}
+
+                    </div>
+
+                    ${project.link
+                        ? `
+                            <a href="${project.link}"
+                               target="_blank"
+                               rel="noopener"
+                               class="project-link">
+
+                                View Project
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                            </a>
+                          `
+                        : ""
+                    }
+
+                </div>
+
+            `;
+
+            const image = card.querySelector("img");
+
+            if (image) {
+
+                image.addEventListener("error", () => {
+
+                    const fallback = document.createElement("div");
+
+                    fallback.className = "project-placeholder";
+
+                    fallback.innerHTML =
+                        `<i class="${project.icon}"></i>`;
+
+                    image.replaceWith(fallback);
+
+                });
+
+            }
+
+            projectGrid.appendChild(card);
+
+        });
+
+
+        // ================= DISPLAY SKILLS =================
+
+        const skillsGrid = document.getElementById("skillsGrid");
+
+        skills.forEach(skill => {
+
+            const card = document.createElement("article");
+
+            card.className = "skill-card";
+
+            card.innerHTML = `
+
+                <div class="skill-icon">
+                    <i class="${skill.icon}"></i>
+                </div>
+
+                <h3>${skill.title}</h3>
+
+                <div class="tags">
+
+                    ${skill.items.map(item =>
+                        `<span class="tag">${item}</span>`
+                    ).join("")}
+
+                </div>
+
+            `;
+
+            skillsGrid.appendChild(card);
+
+        });
+
+
+        // ================= PROJECT FILTERING =================
+
+        const filterButtons =
+            document.querySelectorAll(".filter-button");
+
+        const projectCards =
+            document.querySelectorAll(".project-card");
+
+        const projectCount =
+            document.getElementById("projectCount");
+
+        projectCount.textContent = projects.length + " Projects";
+
+        filterButtons.forEach(button => {
+
+            button.addEventListener("click", () => {
+
+                filterButtons.forEach(btn => {
+
+                    btn.classList.remove("active");
+                    btn.setAttribute("aria-pressed", "false");
+
+                });
+
+                button.classList.add("active");
+                button.setAttribute("aria-pressed", "true");
+
+                const category = button.dataset.filter;
+
+                let count = 0;
+
+                projectCards.forEach(card => {
+
+                    const categories =
+                        card.dataset.categories.split(" ");
+
+                    const show =
+                        category === "all" ||
+                        categories.includes(category);
+
+                    card.hidden = !show;
+
+                    if (show) count++;
+
+                });
+
+                projectCount.textContent =
+                    count + (count === 1 ? " Project" : " Projects");
+
+            });
+
+        });
+
+
+        // ================= MOBILE NAVIGATION =================
+
+        const menuButton = document.getElementById("menuButton");
+        const navLinks = document.getElementById("navLinks");
+
+        function closeMenu() {
+
+            navLinks.classList.remove("open");
+            menuButton.setAttribute("aria-expanded", "false");
+            menuButton.innerHTML =
+                '<i class="fa-solid fa-bars"></i>';
+
         }
-      },{rootMargin:'-22% 0px -55% 0px',threshold:0});
-      document.querySelectorAll('main section[id]').forEach(section=>observer.observe(section));
-    }
 
-    // Reuse existing repository assets. If a local preview lacks them,
-    // try the original published image once; gracefully hide failed images.
-    document.querySelectorAll('img[data-fallback]').forEach(image=>{
-      const onError=()=>{
-        if(image.src!==image.dataset.fallback&&!image.dataset.retried){
-          image.dataset.retried='true';
-          image.src=image.dataset.fallback;
-          return;
-        }
-        if(image.closest('.portrait')){
-          image.style.display='none';
-          image.parentElement.querySelector('.portrait-fallback').style.display='flex';
-        }else{
-          image.closest('.project-image').style.display='none';
-        }
-      };
-      image.addEventListener('error',onError);
-      if(image.complete&&image.naturalWidth===0)onError();
-    });
-    document.querySelector('#year').textContent=new Date().getFullYear();
-  </script>
+        menuButton.addEventListener("click", () => {
+
+            const isOpen = navLinks.classList.toggle("open");
+
+            menuButton.setAttribute(
+                "aria-expanded",
+                String(isOpen)
+            );
+
+            menuButton.innerHTML = isOpen
+
+                ? '<i class="fa-solid fa-xmark"></i>'
+                : '<i class="fa-solid fa-bars"></i>';
+
+        });
+
+        document.querySelectorAll(".nav-links a").forEach(link => {
+
+            link.addEventListener("click", closeMenu);
+
+        });
+
+        document.addEventListener("keydown", event => {
+
+            if (event.key === "Escape") {
+                closeMenu();
+            }
+
+        });
+
+
+        // ================= BACK TO TOP =================
+
+        const backToTop = document.getElementById("backToTop");
+
+        window.addEventListener("scroll", () => {
+
+            backToTop.style.display =
+                window.scrollY > 400 ? "block" : "none";
+
+        });
+
+        backToTop.addEventListener("click", () => {
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+        });
+
+
+        // ================= DYNAMIC COPYRIGHT =================
+
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+    </script>
+
 </body>
 </html>
