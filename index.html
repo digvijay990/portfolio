@@ -1,488 +1,372 @@
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Digvijay R. Borse | Portfolio</title>
-
-  <!-- Font -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digvijay R. Borse | AI, Machine Learning & Data Analytics</title>
+  <meta name="description" content="Portfolio of Digvijay R. Borse, Computer Engineering graduate and incoming MSc Computing (Artificial Intelligence) student at Dublin City University. Explore machine learning, data science, Power BI and research projects.">
+  <meta name="theme-color" content="#f6f7f8">
+  <meta property="og:title" content="Digvijay R. Borse | AI, Machine Learning & Data Analytics">
+  <meta property="og:description" content="Machine learning, computer vision, business intelligence and applied research projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://digvijay990.github.io/portfolio/">
+  <meta property="og:image" content="https://digvijay990.github.io/portfolio/photo11.png">
+  <link rel="canonical" href="https://digvijay990.github.io/portfolio/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    /* ---------- Reset & Base ---------- */
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: 'Inter', sans-serif;
-      background: #0e0e0e; /* your color scheme */
-      color: #fff;
-      -webkit-font-smoothing:antialiased;
-      -moz-osx-font-smoothing:grayscale;
-    }
-    a { color: inherit; text-decoration: none; }
-    section { padding: 4rem 1.5rem; max-width: 1200px; margin: 0 auto; }
-
-    /* ---------- NAV ---------- */
-    nav {
-      position: fixed;
-      inset: 0 0 auto 0;
-      height: 64px;
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      z-index: 1200;
-      background: rgba(14,14,14,0.35);
-      backdrop-filter: blur(6px);
-      transition: background 300ms ease, box-shadow 300ms ease;
-      padding: 0 2rem;
-    }
-    nav.scrolled {
-      background: rgba(14,14,14,0.95);
-      box-shadow: 0 6px 24px rgba(0,0,0,0.6);
-    }
-    .nav-center {
-      width:100%;
-      max-width:1100px;
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-    }
-    .brand {
-      font-weight:700;
-      letter-spacing:0.4px;
-      color:#fff;
-    }
-    .nav-center ul {
-      display:flex;
-      gap:1.6rem;
-      list-style:none;
-      align-items:center;
-    }
-    .nav-center ul li a {
-      color:#ddd;
-      font-weight:600;
-      padding:6px 8px;
-      border-radius:6px;
-      transition: color .2s, background .2s;
-    }
-    .nav-center ul li a:hover { color:#00f6ff; background: rgba(0,246,255,0.04); }
-
-    /* ---------- HERO ---------- */
-    #hero {
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      height:100vh;
-      padding-top:64px; /* for fixed nav */
-      position:relative;
-      overflow:hidden;
-      background: linear-gradient(90deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
-    }
-    .hero-inner {
-      display:flex;
-      gap:2rem;
-      align-items:center;
-      width:100%;
-      max-width:1200px;
-      padding: 2rem;
-    }
-
-    /* left text */
-    .hero-left { flex:1; text-align:right; padding-right:2rem; }
-    .hero-left h1 { font-size: clamp(2rem, 4.5vw, 3.2rem); margin-bottom:0.4rem; }
-    .hero-left h3 { color:#00f6ff; margin-bottom:1rem; font-weight:600; }
-    .hero-left p { color:#d5d5d5; max-width:44rem; line-height:1.6; }
-
-    /* animated tags below */
-    #animatedText {
-      color:#00f6ff;
-      font-weight:700;
-      margin-top:1rem;
-      font-size:1.05rem;
-      height:1.8rem;
-      border-right:2px solid #00f6ff;
-      white-space:nowrap;
-      overflow:hidden;
-      animation: blink 1s infinite;
-      display:inline-block;
-    }
-    @keyframes blink { 0%,100%{ border-color: transparent } 50%{ border-color: #00f6ff } }
-
-    /* hero image column */
-    .hero-img { flex:0 0 420px; display:flex; align-items:center; justify-content:center; }
-    .hero-img img {
-      width:auto;
-      max-width:100%;
-      max-height:72vh;
-      object-fit:contain;
-      border-radius:10px;
-      box-shadow: 0 12px 40px rgba(0,0,0,0.6);
-      border: 1px solid rgba(255,255,255,0.03);
-      background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
-    }
-
-    /* resume button */
-    .cta-row { margin-top:1.25rem; display:flex; gap:1rem; justify-content:flex-end; }
-    .btn {
-      display:inline-block;
-      padding:0.6rem 1rem;
-      border-radius:8px;
-      font-weight:600;
-      cursor:pointer;
-      transition: transform .18s ease, box-shadow .18s ease;
-    }
-    .btn-primary {
-      background:#00f6ff;
-      color:#000;
-      box-shadow: 0 8px 30px rgba(0,246,255,0.08);
-    }
-    .btn-outline {
-      border:1px solid rgba(255,255,255,0.06);
-      color:#fff;
-      background:transparent;
-    }
-    .btn-primary:hover { transform: translateY(-3px); }
-    .btn-outline:hover { transform:translateY(-3px); border-color:#00f6ff; color:#00f6ff; }
-
-    /* ---------- SECTIONS ---------- */
-    h2 { font-size:2rem; color:#00f6ff; text-align:left; margin-bottom:1.2rem; }
-    .section-sub { color:#cfcfcf; margin-bottom:1rem; }
-
-    /* About */
-    #about p { color:#d3d3d3; line-height:1.7; max-width:920px; margin:auto; text-align:left; }
-
-    /* Skills */
-    ul.skills-list {
-      display:flex;
-      gap:.8rem;
-      flex-wrap:wrap;
-      list-style:none;
-      padding-left:0;
-    }
-    ul.skills-list li {
-      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
-      border-radius:8px;
-      padding:0.45rem 0.9rem;
-      color:#00f6ff;
-      font-weight:600;
-      border: 1px solid rgba(0,246,255,0.06);
-      transition: transform .15s, box-shadow .15s;
-    }
-    ul.skills-list li:hover { transform: translateY(-4px); box-shadow: 0 10px 30px rgba(0,246,255,0.06); color:#000; background:#00f6ff; }
-
-    /* Highlights (small stat cards) */
-    .highlights { display:flex; gap:1rem; flex-wrap:wrap; margin-top:1rem; }
-    .stat {
-      background:#0f0f0f;
-      border-radius:10px;
-      padding:1rem 1.2rem;
-      min-width:150px;
-      text-align:center;
-      border: 1px solid rgba(255,255,255,0.03);
-    }
-    .stat strong { display:block; color:#00f6ff; font-size:1.4rem; }
-
-    /* Experience / Card */
-    .experience .card {
-      background: #1c1c1c;
-      border-radius:12px;
-      padding:1.2rem;
-      border: 1px solid rgba(255,255,255,0.03);
-    }
-    .experience .meta { color:#cfcfcf; font-size:.95rem; margin-top:.5rem; }
-
-    /* Projects — kept from original, tuned slightly */
-    .projects {
-      display:grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap:1.25rem;
-    }
-    .project-card {
-      background:#1c1c1c;
-      border-radius:10px;
-      overflow:hidden;
-      transition: transform .28s ease, box-shadow .28s ease;
-    }
-    .project-card:hover { transform: translateY(-6px); box-shadow: 0 18px 40px rgba(0,0,0,0.6); }
-    .project-card img { width:100%; display:block; }
-    .project-body { padding:1rem; color:#dcdcdc; }
-
-    /* Contact */
-    .contact-grid { display:flex; gap:2rem; flex-wrap:wrap; align-items:center; justify-content:center; }
-    .contact-card {
-      background:#111111; border-radius:10px; padding:1rem 1.2rem; text-align:center; min-width:220px;
-      border: 1px solid rgba(255,255,255,0.03);
-    }
-    .contact-card a { display:block; margin-top:0.5rem; color:#00f6ff; font-weight:600; }
-
-    /* Footer */
-    footer { padding:2rem 1rem; text-align:center; color:#aaa; margin-top:2rem; border-top: 1px solid rgba(255,255,255,0.02); }
-
-    /* ---------- Animations / Responsive ---------- */
-    .fade-in { opacity:0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
-    .fade-in.show { opacity:1; transform:none; }
-
-    @media (max-width: 880px) {
-      .hero-inner { flex-direction:column-reverse; text-align:center; gap:1.2rem; }
-      .hero-left { text-align:center; padding-right:0; }
-      .hero-img { flex: 0 0 auto; max-width:380px; }
-      .cta-row { justify-content:center; }
-    }
-    @media (max-width: 480px) {
-      nav { padding: 0 1rem; }
-      .nav-center ul { gap:1rem; font-size:.95rem; }
-      h2 { font-size:1.6rem; }
-    }
+    :root{--bg:#f6f7f8;--paper:#fff;--ink:#12243a;--muted:#53657b;--line:#dce3e9;--navy:#142a43;--accent:#17675f;--accent-dark:#0c514b;--soft:#edf5f3;--shadow:0 12px 42px rgba(24,44,64,.07);--radius:18px;--max:1160px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:92px}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",Arial,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+    h1,h2,h3,h4,p{margin:0}h1,h2,h3,h4{font-family:Manrope,"DM Sans",Arial,sans-serif;line-height:1.17;letter-spacing:-.035em}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}img{display:block;max-width:100%}ul{margin:0;padding:0;list-style:none}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #258979;outline-offset:4px}
+    .wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto}.skip{position:absolute;left:12px;top:-80px;background:var(--navy);color:white;padding:10px;z-index:100}.skip:focus{top:10px}
+    .site-header{position:sticky;top:0;z-index:20;background:rgba(246,247,248,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-family:Manrope,Arial,sans-serif;letter-spacing:-.035em;white-space:nowrap}.monogram{width:37px;height:37px;display:grid;place-items:center;border-radius:9px;background:var(--navy);color:white;font-size:13px;letter-spacing:.02em}.nav-links{display:flex;align-items:center;gap:23px;font-size:14px;font-weight:650;color:var(--muted)}.nav-links a{padding-block:12px}.nav-links a:hover,.nav-links a[aria-current="location"]{color:var(--accent-dark)}.nav-toggle{display:none;background:transparent;border:1px solid var(--line);padding:8px 12px;border-radius:8px;color:var(--ink)}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:14px;padding:12px 19px;border-radius:9px;border:1px solid transparent;min-height:44px;transition:background .18s,transform .18s,border-color .18s;white-space:nowrap}.button:hover{transform:translateY(-2px)}.primary{background:var(--accent);color:white}.primary:hover{background:var(--accent-dark)}.outline{border-color:#b8c6cf;background:white;color:var(--ink)}.outline:hover{border-color:var(--accent);color:var(--accent-dark)}.nav-cv{border-color:var(--line);background:var(--paper);padding:9px 15px}
+    .arrow{font-size:17px;line-height:1}.eyebrow{text-transform:uppercase;letter-spacing:.115em;font-size:11px;font-weight:800;color:var(--accent-dark);line-height:1.45}.hero{padding:60px 0 36px}.hero-layout{display:grid;grid-template-columns:1.25fr .75fr;gap:66px;align-items:center}.hero-copy{padding:14px 0}.name{font-size:clamp(40px,5.7vw,70px);letter-spacing:-.068em;margin:14px 0 10px;font-weight:800;line-height:1.04}.role{font-size:clamp(19px,2.45vw,29px);font-weight:700;color:var(--accent-dark);line-height:1.35;letter-spacing:-.035em}.hero-description{max-width:610px;color:var(--muted);font-size:17px;margin-top:21px;line-height:1.75}.actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:27px}.hero-socials{display:flex;gap:20px;flex-wrap:wrap;margin-top:24px;font-weight:650;font-size:14px;color:var(--muted)}.hero-socials a:hover{color:var(--accent);text-decoration:underline}.location{display:inline-flex;align-items:center;gap:8px}.dot{width:8px;height:8px;background:var(--accent);border-radius:50%;box-shadow:0 0 0 4px #d9eae5}
+    .portrait{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(146deg,#dfe8e9,#b3c6c9);min-height:385px;border-radius:var(--radius);border:1px solid #c9d6d8;box-shadow:var(--shadow);display:grid;grid-template-rows:1fr auto}.portrait::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(255,255,255,.35) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.35) 1px,transparent 1px);background-size:50px 50px;mask-image:linear-gradient(#0006,transparent 85%)}.portrait img{width:100%;height:350px;object-fit:contain;object-position:center 10%;align-self:end}.portrait-fallback{display:none;min-height:350px;align-items:center;justify-content:center;font-family:Manrope,Arial,sans-serif;font-size:72px;font-weight:800;color:var(--navy)}.portrait-caption{padding:18px 22px;background:var(--navy);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:12px}.portrait-caption strong{font-size:15px}.portrait-caption span{font-size:12px;color:#d1dee9}
+    .proof-strip{display:grid;grid-template-columns:repeat(3,1fr);margin-top:39px;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}.proof{padding:21px 25px;display:flex;gap:12px;align-items:center}.proof+.proof{border-left:1px solid var(--line)}.proof strong{font-size:24px;letter-spacing:-.045em;font-family:Manrope,Arial,sans-serif;line-height:1.1;white-space:nowrap}.proof span{font-size:13px;line-height:1.35;color:var(--muted)}
+    .section{padding:64px 0;border-top:1px solid var(--line)}.section:first-of-type{border-top:0}.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:25px}.section-head h2{font-size:clamp(27px,3.5vw,40px);font-weight:800;margin-top:6px}.section-head p{max-width:495px;color:var(--muted);font-size:15px}.intro-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:24px}.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}.card h3{font-size:20px;margin-bottom:10px}.card p{color:var(--muted);font-size:15px;line-height:1.75}.card p+p{margin-top:12px}.focus-list{display:grid;gap:14px;margin-top:15px}.focus-list li{display:flex;align-items:baseline;gap:12px;font-size:14px;color:var(--muted)}.focus-list li:before{content:"";width:7px;height:7px;flex:0 0 7px;background:var(--accent);border-radius:50%}.focus-list strong{color:var(--ink)}
+    .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.filter{background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:8px 14px;font-size:13px;font-weight:700;color:var(--muted)}.filter:hover{border-color:var(--accent);color:var(--accent)}.filter[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:white}.filter-status{font-size:13px;color:var(--muted);margin-left:auto;align-self:center}
+    .projects-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.project{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);display:flex;flex-direction:column;min-width:0;overflow:hidden;transition:transform .18s,box-shadow .18s}.project:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.project[hidden]{display:none}.project.featured{border-top:3px solid var(--accent)}.project-body{display:flex;flex-direction:column;flex:1;padding:23px}.project-main{flex:1}.project-category{font-size:11px;text-transform:uppercase;letter-spacing:.075em;font-weight:800;color:var(--accent-dark);margin-bottom:9px}.project h3{font-size:21px;line-height:1.23;margin-bottom:9px}.project p{color:var(--muted);font-size:14px;line-height:1.67}.outcome{padding:12px 13px;background:var(--soft);border-radius:8px;font-size:13px;color:var(--accent-dark);font-weight:650;margin:14px 0;line-height:1.5}.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}.tag{background:#f3f5f7;border:1px solid #e3e8ed;border-radius:5px;padding:3px 7px;color:#42576b;font-size:11.5px;font-weight:650;line-height:1.5}.project-actions{border-top:1px solid #e6ebee;margin-top:18px;padding-top:14px;display:flex;gap:13px;align-items:center;flex-wrap:wrap}.text-link{font-size:13px;color:var(--accent-dark);font-weight:800;display:inline-flex;align-items:center;gap:6px}.text-link:hover{text-decoration:underline}.project-image{height:140px;background:#ebf0f2;overflow:hidden;border-bottom:1px solid var(--line)}.project-image img{width:100%;height:100%;object-fit:cover}.project-visual{height:140px;padding:18px 22px;background:#eaf0f2;display:flex;align-items:center;justify-content:space-between;gap:14px;overflow:hidden;border-bottom:1px solid var(--line)}.project-visual strong{font-size:26px;letter-spacing:-.06em;line-height:1.1;color:var(--navy)}.project-visual small{display:block;font-size:11px;color:var(--muted);margin-top:8px;font-weight:650}.project-visual .bars{display:flex;height:75px;gap:7px;align-items:flex-end;flex:0 0 42%}.bars i{width:100%;border-radius:4px 4px 0 0;background:#7dada5}.bars i:nth-child(2n){background:#2d766e}.visual-rain .rain-grid{width:44%;height:76px;display:grid;grid-template-columns:repeat(6,1fr);gap:5px;align-items:end}.rain-grid i{width:100%;background:#689b99;border-radius:3px}.rain-grid i:nth-child(3n){background:#1d6b62}.project-visual.visual-rain{background:#e3efed}.visual-bi{background:#e7edf6}
+    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill-card{padding:21px 22px;background:var(--paper);border:1px solid var(--line);border-radius:13px}.skill-card h3{font-size:17px;line-height:1.3;margin-bottom:12px}.skill-card .tags{margin:0}.skill-card .tag{font-size:12px;padding:5px 8px}
+    .career-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:20px}.timeline{position:relative;padding-left:21px;display:grid;gap:24px}.timeline::before{content:"";position:absolute;left:5px;top:9px;bottom:14px;width:1px;background:#c6d1d9}.timeline-item{position:relative}.timeline-item::before{content:"";position:absolute;left:-21px;top:7px;width:11px;height:11px;background:var(--paper);border:3px solid var(--accent);border-radius:50%}.timeline-item h4{font-size:17px;line-height:1.35}.meta{font-size:13px;font-weight:700;color:var(--accent-dark);margin:4px 0 9px}.timeline-item p,.timeline-item li{font-size:14px;color:var(--muted);line-height:1.7}.bullets{display:grid;gap:6px;padding-left:16px;list-style:disc}.timeline-item .text-link{margin-top:12px}.career-grid .card h3{margin-bottom:25px}
+    .research-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.research-card{display:flex;flex-direction:column;gap:10px}.research-card h3{font-size:20px;margin:0}.status{display:inline-flex;width:fit-content;padding:4px 9px;background:var(--soft);color:var(--accent-dark);border-radius:5px;font-weight:800;font-size:11px;text-transform:uppercase;letter-spacing:.05em}.submitted{background:#edf1f6;color:#3b5874}.research-card .text-link{margin-top:auto}.credentials{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:20px}.credential-list{display:grid;gap:0;margin-top:10px}.credential-list li{display:flex;align-items:flex-start;gap:12px;padding:12px 0;border-bottom:1px solid #e8edf1;font-size:14px;color:var(--muted)}.credential-list li:last-child{border-bottom:0;padding-bottom:0}.credential-list strong{display:block;color:var(--ink);font-size:14px}.credential-list span{display:block;font-size:13px}.credential-marker{flex:0 0 24px;height:24px;border-radius:6px;background:var(--soft);color:var(--accent-dark);display:grid!important;place-items:center;font-weight:800}
+    .contact-section{padding:46px 0 58px}.contact-panel{background:var(--navy);color:white;border-radius:var(--radius);padding:42px;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}.contact-panel .eyebrow{color:#9ccfc8}.contact-panel h2{font-size:clamp(28px,4vw,42px);line-height:1.13;margin:7px 0 13px}.contact-panel p{color:#ccdae5;font-size:15px;max-width:530px}.contact-panel .actions{margin-top:20px}.contact-panel .primary{background:white;color:var(--navy)}.contact-panel .primary:hover{background:#def0eb}.contact-panel .outline{border-color:#728598;background:transparent;color:white}.contact-list{display:grid;gap:13px}.contact-list a{border-bottom:1px solid #ffffff28;padding:0 0 12px;color:white;font-size:14px;overflow-wrap:anywhere}.contact-list a:last-child{border-bottom:0;padding-bottom:0}.contact-list small{display:block;color:#a8baca;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}.contact-list a:hover{text-decoration:underline}
+    footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:13px}.footer-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:1000px){.nav-links{gap:14px;font-size:13px}.hero-layout{gap:32px}.projects-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.proof{padding:18px 17px}.proof strong{font-size:21px}.portrait img{height:330px}}
+    @media(max-width:760px){html{scroll-padding-top:74px}.wrap{width:min(var(--max),calc(100% - 32px))}.nav{min-height:64px;flex-wrap:wrap;gap:12px}.nav-toggle{display:inline-block;margin-left:auto}.nav-cv{display:none}.nav-links{display:none;flex:0 0 100%;padding:0 0 14px;flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links a{padding:10px 0;border-top:1px solid var(--line)}.hero{padding:35px 0 28px}.hero-layout{grid-template-columns:1fr;gap:23px}.hero-copy{padding:0}.name{font-size:46px}.hero-description{font-size:16px}.portrait{max-width:460px;width:100%;min-height:0}.portrait img{height:310px}.portrait-fallback{min-height:310px}.proof-strip{margin-top:24px;grid-template-columns:1fr}.proof+.proof{border-left:0;border-top:1px solid var(--line)}.section{padding:43px 0}.section-head{display:block;margin-bottom:20px}.section-head p{margin-top:9px}.intro-grid,.career-grid,.research-grid,.credentials,.contact-panel{grid-template-columns:1fr}.contact-panel{padding:26px;gap:25px}.filters{gap:7px}.filter-status{width:100%;margin-left:0}.portrait-caption{padding:14px 17px}.card{padding:22px}}
+    @media(max-width:490px){.projects-grid,.skills-grid{grid-template-columns:1fr}.brand{font-size:14px}.name{font-size:40px}.button{white-space:normal}.project-body{padding:20px}.portrait img{height:280px}.portrait-fallback{min-height:280px}.section-head h2{font-size:30px}.contact-panel h2{font-size:32px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
   </style>
+  <noscript><style>@media(max-width:760px){.nav-toggle{display:none}.nav-links{display:flex;flex-direction:row;flex-wrap:wrap;gap:10px;padding-bottom:10px}.nav-links a{border-top:0;padding:3px 0}}</style></noscript>
 </head>
 <body>
-
-  <!-- NAV -->
-  <nav id="nav">
-    <div class="nav-center">
-      <div class="brand">Digvijay R. Borse</div>
-      <ul>
-        <li><a href="#hero">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <!-- HERO -->
-  <section id="hero" aria-label="Hero">
-    <div class="hero-inner">
-      <div class="hero-left">
-        <h1>Digvijay R. Borse</h1>
-        <h3>Computer Science Engineer</h3>
-        <p>Machine Learning Developer | Python Coder | Data Analyst | Researcher (ML/AI)</p>
-
-        <div id="animatedText" aria-hidden="true"></div>
-
-        <div class="cta-row">
-          <a class="btn btn-primary" href="Digvijay_Resume.pdf" target="_blank" download>Download Resume</a>
-          <a class="btn btn-outline" href="#contact">Contact Me</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="monogram" aria-hidden="true">DB</span> Digvijay R. Borse</a>
+      <button class="nav-toggle" id="menuToggle" type="button" aria-controls="navLinks" aria-expanded="false">Menu</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#contact">Contact</a>
+      </div>
+      <a class="button nav-cv" href="Digvijay_Resume.pdf" target="_blank" rel="noopener">Résumé <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="home" aria-labelledby="hero-title">
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <div class="eyebrow">Computer Engineering · Applied AI</div>
+          <h1 class="name" id="hero-title">Digvijay R. Borse</h1>
+          <p class="role">AI &amp; Machine Learning · Data Analytics · Business Intelligence</p>
+          <p class="hero-description">I build data-driven solutions that turn complex problems into practical insights — from computer vision and predictive modelling to interactive business intelligence dashboards. Incoming MSc Computing (Artificial Intelligence) student at Dublin City University.</p>
+          <div class="actions">
+            <a class="button primary" href="#projects">Explore my work <span class="arrow" aria-hidden="true">↓</span></a>
+            <a class="button outline" href="Digvijay_Resume.pdf" download>Download résumé <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-socials">
+            <span class="location"><span class="dot" aria-hidden="true"></span>Dublin, Ireland · From Jan 2027</span>
+            <a href="https://github.com/digvijay990" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/digvijay-borse-41481b259" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
+        </div>
+        <div class="portrait">
+          <img src="photo11.png" alt="Portrait of Digvijay R. Borse" data-fallback="https://digvijay990.github.io/portfolio/photo11.png" fetchpriority="high">
+          <div class="portrait-fallback" aria-hidden="true">DB</div>
+          <div class="portrait-caption"><strong>Digvijay R. Borse</strong><span>AI &amp; data professional</span></div>
         </div>
       </div>
-
-      <div class="hero-img">
-        <img src="photo11.png" alt="Digvijay R. Borse" />
+      <div class="proof-strip" aria-label="Professional highlights">
+        <div class="proof"><strong>2×</strong><span>First Prize<br>INNOVATE 2024 &amp; 2025</span></div>
+        <div class="proof"><strong>IEEE</strong><span>Published researcher<br>Computer vision</span></div>
+        <div class="proof"><strong>10</strong><span>Projects showcased<br>Across AI &amp; analytics</span></div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ABOUT -->
-  <section id="about" class="fade-in">
-    <h2>About Me</h2>
-    <p>
-      Motivated and detail-oriented Computer Science student and engineer with strong skills in Python, Machine Learning, Deep Learning, SQL, and data visualization using Power BI.
-      I have authored research papers focused on house price prediction and medical data analysis using machine learning techniques. I enjoy solving real-world problems with data and building reliable ML pipelines end-to-end.
-    </p>
-
-    <div class="highlights" style="margin-top:1.4rem;">
-      <div class="stat"><strong>10+</strong><span style="display:block; font-size:.9rem; color:#cfcfcf;">Projects</span></div>
-      <div class="stat"><strong>2</strong><span style="display:block; font-size:.9rem; color:#cfcfcf;">Research Papers</span></div>
-      <div class="stat"><strong>5+</strong><span style="display:block; font-size:.9rem; color:#cfcfcf;">Certifications</span></div>
-    </div>
-  </section>
-
-  <!-- SKILLS -->
-  <section id="skills" class="fade-in">
-    <h2>Skills</h2>
-    <p class="section-sub">Technologies and tools I use frequently</p>
-    <ul class="skills-list">
-      <li>Python</li>
-      <li>Machine Learning</li>
-      <li>Deep Learning</li>
-      <li>Power BI</li>
-      <li>Data Analysis</li>
-      <li>SQL</li>
-      <li>HTML/CSS</li>
-      <li>JavaScript</li>
-      <li>Git / GitHub</li>
-    </ul>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience" class="experience fade-in">
-    <h2>Experience</h2>
-
-    <div class="card">
-      <strong>Data Science Intern — Skill Field Metro</strong>
-      <div class="meta">Internship — <em>Jan 2025</em></div>
-      <p style="margin-top:.6rem; color:#d3d3d3;">
-        Completed an internship in Data Science where I worked on data preprocessing, exploratory analysis, feature engineering, and building supervised learning models. Gained hands-on experience with Python, pandas, scikit-learn, model evaluation, and basic model deployment principles.
-      </p>
-      <a href="skillfieldmetro_certificate.pdf" target="_blank" rel="noopener" style="margin-top:.7rem; display:inline-block; color:#00f6ff; font-weight:700;">
-        View Certificate (Skill Field Metro)
-      </a>
-    </div>
-  </section>
-
-  <!-- PROJECTS (kept as-is from your original content) -->
-  <section id="projects" class="fade-in">
-    <h2>Projects</h2>
-
-    <div class="projects">
-      <!-- Project 1 -->
-      <div class="project-card">
-        <img src="poultry.png" alt="Poultry Farm Disease Detection">
-        <div class="project-body">
-          <strong>Poultry Farm Disease Detection</strong>
-          <p>Detection Of the diseases using CNN in the poultry farms.</p>
-          <a class="button" href="https://github.com/digvijay990/Poultry_Farm-Disease-detection-Using-CNN" target="_blank" style="color:#00f6ff; font-weight:600;">View on GitHub</a>
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">Profile</div><h2>About me</h2></div><p>Combining engineering fundamentals with applied machine learning and business insight.</p></div>
+        <div class="intro-grid">
+          <article class="card">
+            <h3>Engineering with a data-first mindset</h3>
+            <p>I am a Computer Engineering graduate from Pimpri Chinchwad College of Engineering, Pune (2022–2026), with hands-on experience in machine learning, deep learning, computer vision, data analytics and business intelligence.</p>
+            <p>My work spans agriculture, healthcare research, hydrology, real estate and sales analytics. I enjoy working across the full analytical workflow: understanding a problem, preparing data, building and evaluating models, and communicating findings through usable applications and dashboards.</p>
+          </article>
+          <article class="card">
+            <h3>Areas of interest</h3>
+            <ul class="focus-list">
+              <li><span><strong>Applied AI &amp; machine learning</strong> — intelligent systems, predictive models and evaluation</span></li>
+              <li><span><strong>Data science &amp; analytics</strong> — data preparation, statistical analysis and actionable insights</span></li>
+              <li><span><strong>Business intelligence</strong> — KPI dashboards, dimensional models and reporting</span></li>
+              <li><span><strong>Research &amp; deployment</strong> — practical, reproducible solutions</span></li>
+            </ul>
+          </article>
         </div>
       </div>
+    </section>
 
-      <!-- Project 2 -->
-      <div class="project-card">
-        <img src="blood.png" alt="Blood Group Detection">
-        <div class="project-body">
-          <strong>Blood Group Detection</strong>
-          <p>CNN model predicting blood group from fingerprint images.</p>
-          <a class="button" href="https://github.com/digvijay990/Blood-Group-Detection-using-ML" target="_blank" style="color:#00f6ff; font-weight:600;">View on GitHub</a>
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">Portfolio</div><h2>Selected projects</h2></div><p>Applied work across computer vision, predictive modelling, research, dashboards and software development.</p></div>
+        <div class="filters" aria-label="Filter projects">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">All projects</button>
+          <button class="filter" type="button" data-filter="ai" aria-pressed="false">AI &amp; ML</button>
+          <button class="filter" type="button" data-filter="vision" aria-pressed="false">Computer vision</button>
+          <button class="filter" type="button" data-filter="analytics" aria-pressed="false">Data &amp; BI</button>
+          <button class="filter" type="button" data-filter="research" aria-pressed="false">Research</button>
+          <button class="filter" type="button" data-filter="development" aria-pressed="false">Development</button>
+          <span class="filter-status" id="projectCount" aria-live="polite">10 projects</span>
+        </div>
+        <div class="projects-grid" id="projectGrid">
+          <article class="project featured" data-categories="ai vision">
+            <div class="project-image"><img src="poultry.png" data-fallback="https://digvijay990.github.io/portfolio/poultry.png" alt="Poultry disease detection project" loading="lazy"></div>
+            <div class="project-body"><div class="project-main">
+              <div class="project-category">Computer vision · Award-winning project</div>
+              <h3>Poultry Disease Detection</h3>
+              <p>Built image classification models to identify healthy poultry and three disease categories from fecal images. Developed a Streamlit interface for image uploads and camera-based prediction.</p>
+              <div class="outcome">93% reported classification accuracy · 5,000+ images · INNOVATE 2025 First Prize</div>
+              <div class="tags"><span class="tag">CNN</span><span class="tag">ResNet50</span><span class="tag">YOLOv8</span><span class="tag">PyTorch</span><span class="tag">Streamlit</span></div>
+            </div><div class="project-actions"><a class="text-link" href="https://github.com/digvijay990/Poultry_Farm-Disease-detection-Using-CNN" target="_blank" rel="noopener">View repository ↗</a></div></div>
+          </article>
+          <article class="project featured" data-categories="ai analytics research">
+            <div class="project-visual visual-rain"><div><strong>60 → 30 → 15</strong><small>Minute-scale rainfall estimation · schematic</small></div><div class="rain-grid" aria-hidden="true"><i style="height:20%"></i><i style="height:42%"></i><i style="height:100%"></i><i style="height:70%"></i><i style="height:36%"></i><i style="height:18%"></i></div></div>
+            <div class="project-body"><div class="project-main">
+              <div class="project-category">Applied research · Hydrology</div>
+              <h3>Rainfall Disaggregation &amp; IDF Curves</h3>
+              <p>Developed a hierarchical ANN workflow using Hyderabad hourly rainfall data from 1971–2013. Applied temporal features, transfer learning and rainfall conservation to estimate 30- and 15-minute rainfall for drainage analysis.</p>
+              <div class="outcome">Compared ANN, Random Forest and XGBoost; generated Intensity–Duration–Frequency curves.</div>
+              <div class="tags"><span class="tag">ANN</span><span class="tag">XGBoost</span><span class="tag">Time series</span><span class="tag">Transfer learning</span><span class="tag">Python</span></div>
+            </div><div class="project-actions"><a class="text-link" href="#research">Related research ↘</a></div></div>
+          </article>
+          <article class="project featured" data-categories="analytics">
+            <div class="project-visual visual-bi"><div><strong>Sales<br>Analytics</strong><small>Interactive reporting · schematic</small></div><div class="bars" aria-hidden="true"><i style="height:36%"></i><i style="height:66%"></i><i style="height:48%"></i><i style="height:84%"></i><i style="height:72%"></i></div></div>
+            <div class="project-body"><div class="project-main">
+              <div class="project-category">Business intelligence · Power BI</div>
+              <h3>Sales &amp; Business Intelligence Dashboards</h3>
+              <p>Created interactive sales and operational dashboards using Power Query, data modelling, DAX measures, relationships and SQL integration to analyse performance, trends and key business indicators.</p>
+              <div class="outcome">KPI views, filters, slicers, drill-down and drill-through for exploratory reporting.</div>
+              <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">SQL</span><span class="tag">Data modelling</span></div>
+            </div></div>
+          </article>
+          <article class="project" data-categories="ai analytics">
+            <div class="project-image"><img src="house.png" data-fallback="https://digvijay990.github.io/portfolio/house.png" alt="Mumbai property price prediction project" loading="lazy"></div>
+            <div class="project-body"><div class="project-main">
+              <div class="project-category">Predictive analytics · Award-winning project</div>
+              <h3>Mumbai House Price Prediction</h3>
+              <p>Analysed real estate data and engineered features for location, property size and other characteristics. Compared regression models using R², MAE and RMSE.</p>
+              <div class="outcome">R² of 0.89 on validation data · INNOVATE 2024 First Prize</div>
+              <div class="tags"><span class="tag">Regression</span><span class="tag">XGBoost</span><span class="tag">Random Forest</span><span class="tag">Scikit-learn</span><span class="tag">EDA</span></div>
+            </div><div class="project-actions"><a class="text-link" href="https://github.com/digvijay990/Mumbai-House-Price-Prediction" target="_blank" rel="noopener">View repository ↗</a></div></div>
+          </article>
+          <article class="project" data-categories="ai vision research">
+            <div class="project-image"><img src="teeth.png" data-fallback="https://digvijay990.github.io/portfolio/teeth.png" alt="Skeletal malocclusion classification research" loading="lazy"></div>
+            <div class="project-body"><div class="project-main">
+              <div class="project-category">Computer vision · IEEE research</div>
+              <h3>Skeletal Malocclusion Detection</h3>
+              <p>Developed a convolutional neural network to classify skeletal malocclusion into Class I, Class II and Class III as part of academic orthodontic image research.</p>
+              <div class="outcome">Contributed to an IEEE publication on CNN-based malocclusion classification.</div>
+              <div class="tags"><span class="tag">CNN</span><span class="tag">Deep learning</span><span class="tag">Classification</span><span class="tag">Image analysis</span></div>
+            </div><div class="project-actions"><a class="text-link" href="https://github.com/digvijay990/Skeletal-maclussion-Detection-Using-fingerprints-" target="_blank" rel="noopener">Project repository ↗</a><a class="text-link" href="#research">Research ↘</a></div></div>
+          </article>
+          <article class="project" data-categories="ai vision research">
+            <div class="project-image"><img src="blood.png" data-fallback="https://digvijay990.github.io/portfolio/blood.png" alt="Fingerprint pattern analysis project" loading="lazy"></div>
+            <div class="project-body"><div class="project-main">
+              <div class="project-category">Exploratory academic research</div>
+              <h3>Blood Group Detection from Fingerprint Patterns</h3>
+              <p>Explored fingerprint features using supervised classification, including Logistic Regression, Decision Tree and SVM. This was an academic feasibility study, not a clinically validated blood-typing method.</p>
+              <div class="outcome">1,200+ images · 78% reported accuracy in exploratory testing</div>
+              <div class="tags"><span class="tag">SVM</span><span class="tag">Logistic Regression</span><span class="tag">Decision Tree</span><span class="tag">Python</span></div>
+            </div><div class="project-actions"><a class="text-link" href="https://github.com/digvijay990/Blood-Group-Detection-using-ML" target="_blank" rel="noopener">View repository ↗</a></div></div>
+          </article>
+          <article class="project" data-categories="ai analytics">
+            <div class="project-body"><div class="project-main">
+              <div class="project-category">Classification · Internship project</div>
+              <h3>Credit Card Fraud Detection</h3>
+              <p>Explored transaction data, preprocessing and classification approaches to identify potentially fraudulent transactions. Compared supervised models with classification metrics and confusion matrices.</p>
+              <div class="tags"><span class="tag">PCA</span><span class="tag">Logistic Regression</span><span class="tag">Random Forest</span><span class="tag">XGBoost</span><span class="tag">Scikit-learn</span></div>
+            </div></div>
+          </article>
+          <article class="project" data-categories="ai analytics research">
+            <div class="project-body"><div class="project-main">
+              <div class="project-category">Time-series ML · In progress</div>
+              <h3>Forex Market Direction Modelling</h3>
+              <p>Experimental notebook project investigating short-horizon price direction across currency pairs. Focused on time-aware validation, leakage prevention and volatility-adjusted target design using historical data.</p>
+              <div class="tags"><span class="tag">Time series</span><span class="tag">Python</span><span class="tag">Feature engineering</span><span class="tag">Jupyter</span></div>
+            </div></div>
+          </article>
+          <article class="project" data-categories="development">
+            <div class="project-body"><div class="project-main">
+              <div class="project-category">Software development</div>
+              <h3>Personal Portfolio Website</h3>
+              <p>Designed, built and deployed a responsive personal portfolio on GitHub Pages to communicate technical skills, research, projects and professional experience.</p>
+              <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div>
+            </div><div class="project-actions"><a class="text-link" href="#home">View portfolio ↑</a></div></div>
+          </article>
+          <article class="project" data-categories="development">
+            <div class="project-body"><div class="project-main">
+              <div class="project-category">Programming fundamentals</div>
+              <h3>Python Projects &amp; Practice</h3>
+              <p>A collection of Python programs and exercises developed to strengthen programming, problem solving, data structures and core software engineering fundamentals.</p>
+              <div class="tags"><span class="tag">Python</span><span class="tag">OOP</span><span class="tag">Problem solving</span><span class="tag">Git</span></div>
+            </div><div class="project-actions"><a class="text-link" href="https://github.com/digvijay990/python_projects" target="_blank" rel="noopener">View repository ↗</a></div></div>
+          </article>
+        </div>
+        <div style="margin-top:23px"><a class="button outline" href="https://github.com/digvijay990" target="_blank" rel="noopener">Explore my GitHub <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">Technical toolkit</div><h2>Skills &amp; technologies</h2></div><p>Tools I have used or studied across model development, analytics and deployment.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><h3>Programming &amp; databases</h3><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">C</span><span class="tag">C++</span><span class="tag">JavaScript</span><span class="tag">HTML/CSS</span><span class="tag">MySQL</span><span class="tag">MongoDB</span></div></article>
+          <article class="skill-card"><h3>Machine learning</h3><div class="tags"><span class="tag">Scikit-learn</span><span class="tag">Regression</span><span class="tag">Classification</span><span class="tag">Supervised learning</span><span class="tag">Unsupervised learning</span><span class="tag">Random Forest</span><span class="tag">XGBoost</span><span class="tag">SVM</span></div></article>
+          <article class="skill-card"><h3>Deep learning &amp; computer vision</h3><div class="tags"><span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">PyTorch</span><span class="tag">CNN</span><span class="tag">ANN</span><span class="tag">RNN</span><span class="tag">LSTM</span><span class="tag">YOLOv8</span><span class="tag">Transfer learning</span></div></article>
+          <article class="skill-card"><h3>Data science &amp; analysis</h3><div class="tags"><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">EDA</span><span class="tag">Data cleaning</span><span class="tag">Feature engineering</span><span class="tag">Data transformation</span><span class="tag">Outlier detection</span><span class="tag">Missing values</span><span class="tag">Statistical analysis</span><span class="tag">Time series</span><span class="tag">Trend analysis</span></div></article>
+          <article class="skill-card"><h3>Business intelligence</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">Power Query</span><span class="tag">DAX</span><span class="tag">KPI dashboards</span><span class="tag">Data modelling</span><span class="tag">Data relationships</span><span class="tag">Measures &amp; calculated columns</span><span class="tag">Drill-through &amp; drill-down</span><span class="tag">Slicers &amp; filters</span><span class="tag">SQL integration</span></div></article>
+          <article class="skill-card"><h3>Visualisation &amp; evaluation</h3><div class="tags"><span class="tag">Matplotlib</span><span class="tag">Seaborn</span><span class="tag">Tableau</span><span class="tag">Excel</span><span class="tag">Interactive dashboards</span><span class="tag">Confusion matrix</span><span class="tag">Precision</span><span class="tag">Recall</span><span class="tag">F1-score</span><span class="tag">R²</span><span class="tag">MAE</span><span class="tag">RMSE</span></div></article>
+          <article class="skill-card"><h3>Deployment &amp; cloud</h3><div class="tags"><span class="tag">Docker</span><span class="tag">Streamlit</span><span class="tag">Flask</span><span class="tag">AWS EC2</span><span class="tag">AWS S3</span><span class="tag">Google Cloud</span><span class="tag">API integration</span></div></article>
+          <article class="skill-card"><h3>Developer tools &amp; workflow</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Jupyter Notebook</span><span class="tag">ETL pipelines</span><span class="tag">Agile development</span></div></article>
         </div>
       </div>
+    </section>
 
-      <!-- Project 3 -->
-      <div class="project-card">
-        <img src="house.png" alt="House Price Prediction">
-        <div class="project-body">
-          <strong>House Price Prediction</strong>
-          <p>XGBoost regression model on real estate dataset.</p>
-          <a class="button" href="https://github.com/digvijay990/Mumbai-House-Price-Prediction" target="_blank" style="color:#00f6ff; font-weight:600;">View on GitHub</a>
+    <section class="section" id="experience">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">Professional background</div><h2>Experience &amp; education</h2></div><p>Technical experience, academic development and hands-on business coordination.</p></div>
+        <div class="career-grid">
+          <article class="card">
+            <h3>Professional experience</h3>
+            <div class="timeline">
+              <div class="timeline-item"><h4>Data Science Intern</h4><div class="meta">SkillFied Mentor · Jun–Jul 2025</div><ul class="bullets"><li>Cleaned, explored and preprocessed data using Python, Pandas and NumPy.</li><li>Engineered features and built models with Random Forest, XGBoost and Logistic Regression.</li><li>Evaluated and compared model performance across classification and regression tasks.</li></ul><a class="text-link" href="skillfieldmetro_certificate.pdf" target="_blank" rel="noopener">View internship certificate ↗</a></div>
+              <div class="timeline-item"><h4>Occasional Business Support</h4><div class="meta">Family poultry business</div><ul class="bullets"><li>Supported operational planning, business correspondence and stakeholder communication.</li><li>Assisted with employee coordination, import/export discussions and ideas for operational efficiency.</li></ul></div>
+            </div>
+          </article>
+          <article class="card">
+            <h3>Education</h3>
+            <div class="timeline">
+              <div class="timeline-item"><h4>Dublin City University, Ireland</h4><div class="meta">Starting January 2027</div><p>MSc Computing (Artificial Intelligence)</p></div>
+              <div class="timeline-item"><h4>Pimpri Chinchwad College of Engineering, Pune</h4><div class="meta">2022 – 2026</div><p>B.Tech in Computer Engineering</p><p><strong>CGPA:</strong> 7.15 / 10</p></div>
+              <div class="timeline-item"><h4>College activities</h4><div class="meta">PCCOE</div><p>Led a college project through completion and volunteered in event crowd management.</p></div>
+            </div>
+          </article>
         </div>
       </div>
-       <!-- Project 5 -->
-      <div class="project-card">
-        <img src="teeth.png" alt="Skeletal maclussion Detection-Using fingerprints">
-        <div class="project-body">
-          <strong>Skeletal maclussion Detection Using fingerprints</strong>
-          <p>Usinf Machine learning algorithm to clasify in which category(skeletal Maclission) humans fall i.e.Class I,classII or Class III (Stages of the disease)</p>
-          <a class="button" href="https://github.com/digvijay990/Skeletal-maclussion-Detection-Using-fingerprints-" target="_blank" style="color:#00f6ff; font-weight:600;">View on GitHub</a>
+    </section>
+
+    <section class="section" id="research">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">Academic contributions</div><h2>Research &amp; recognition</h2></div><p>Published and submitted research, competitions, and professional development.</p></div>
+        <div class="research-grid">
+          <article class="card research-card"><span class="status">IEEE · Published</span><h3>Malocclusion Detection using CNN</h3><p>Research on the use of convolutional neural networks for classifying skeletal malocclusion into Class I, II and III.</p><a class="text-link" href="https://github.com/digvijay990/Skeletal-maclussion-Detection-Using-fingerprints-" target="_blank" rel="noopener">Related project ↗</a></article>
+          <article class="card research-card"><span class="status submitted">IEEE ICCUBEA 2026 · Submitted</span><h3>Rainfall Disaggregation Using Gradient Boosting Models: A Comparative Study of XGBoost and LightGBM with Blending Approach</h3><p>Submitted to the 10th IEEE ICCUBEA 2026. Paper ID: 1928. Publication status is not yet confirmed.</p></article>
+        </div>
+        <div class="credentials">
+          <article class="card">
+            <h3>Achievements</h3>
+            <ul class="credential-list">
+              <li><span class="credential-marker" aria-hidden="true">★</span><div><strong>First Prize — INNOVATE 2025</strong><span>Poultry Farm Disease Detection using CNN and YOLOv8</span></div></li>
+              <li><span class="credential-marker" aria-hidden="true">★</span><div><strong>First Prize — INNOVATE 2024</strong><span>House Price Prediction using Machine Learning</span></div></li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Certifications &amp; training</h3>
+            <ul class="credential-list">
+              <li><span class="credential-marker" aria-hidden="true">✓</span><div><strong>Python for Data Science and Machine Learning</strong><span>Udemy · 100 days, 50 hours</span></div></li>
+              <li><span class="credential-marker" aria-hidden="true">✓</span><div><strong>SQL for Data Analysis</strong><span>Coursera</span></div></li>
+              <li><span class="credential-marker" aria-hidden="true">✓</span><div><strong>Ed Quest Hackathon 2025</strong><span>Participation</span></div></li>
+            </ul>
+          </article>
         </div>
       </div>
-      <!-- Project 4 -->
-      <div class="project-card">
-        <img src="python.png" alt="Python Projects">
-        <div class="project-body">
-          <strong>Python Projects</strong>
-          <p>Practice & foundational Python programs.</p>
-          <a class="button" href="https://github.com/digvijay990/python_projects" target="_blank" style="color:#00f6ff; font-weight:600;">View on GitHub</a>
+    </section>
+
+    <section class="contact-section wrap" id="contact">
+      <div class="contact-panel">
+        <div><div class="eyebrow">Get in touch</div><h2>Let's build something meaningful.</h2><p>Interested in AI/ML, data science, analytics and business intelligence opportunities, research collaborations and graduate roles.</p>
+          <div class="actions"><a class="button primary" href="mailto:digvijayborse4@gmail.com">Email me <span aria-hidden="true">↗</span></a><a class="button outline" href="Digvijay_Resume.pdf" download>Download résumé</a></div>
+        </div>
+        <div class="contact-list">
+          <a href="mailto:digvijayborse4@gmail.com"><small>Email</small>digvijayborse4@gmail.com</a>
+          <a href="https://www.linkedin.com/in/digvijay-borse-41481b259" target="_blank" rel="noopener"><small>LinkedIn</small>Digvijay Borse ↗</a>
+          <a href="https://github.com/digvijay990" target="_blank" rel="noopener"><small>GitHub</small>github.com/digvijay990 ↗</a>
         </div>
       </div>
-    </div>
-  </section>
-  
-
-  <!-- CONTACT -->
-  <section id="contact" class="fade-in">
-    <h2>Contact</h2>
-    <p class="section-sub" style="text-align:center; margin-bottom:1.2rem;">Get in touch — I'd love to hear about opportunities to collaborate.</p>
-
-    <div class="contact-grid">
-      <div class="contact-card">
-        <strong>Email</strong>
-        <div><a href="mailto:digvijay.borse22@pccoepune.org">digvijay.borse22@pccoepune.org</a></div>
-      </div>
-
-      <div class="contact-card">
-        <strong>GitHub</strong>
-        <div><a href="https://github.com/digvijay990" target="_blank" rel="noopener">github.com/digvijay990</a></div>
-      </div>
-
-      <div class="contact-card">
-        <strong>LinkedIn</strong>
-        <div><a href="https://www.linkedin.com/in/digvijay-borse-41481b259" target="_blank" rel="noopener">linkedin.com/in/digvijay-borse-41481b259</a></div>
-      </div>
-    </div>
-
-    <!-- Simple contact form (sends via mailto) -->
-    <form id="contactForm" style="max-width:760px;margin:1.4rem auto 0; display:flex; gap:.6rem; flex-wrap:wrap;">
-      <input id="name" placeholder="Your name" required style="flex:1; padding:.7rem; border-radius:8px; border:1px solid rgba(255,255,255,0.04); background:#0f0f0f; color:#fff;">
-      <input id="email" placeholder="Your email" type="email" required style="flex:1; padding:.7rem; border-radius:8px; border:1px solid rgba(255,255,255,0.04); background:#0f0f0f; color:#fff;">
-      <textarea id="message" placeholder="Message" rows="4" required style="width:100%; padding:.7rem; border-radius:8px; border:1px solid rgba(255,255,255,0.04); background:#0f0f0f; color:#fff;"></textarea>
-      <button type="submit" class="btn btn-primary" style="margin-left:auto;">Send Message</button>
-    </form>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    &copy; 2025 Digvijay R. Borse. All rights reserved.
-  </footer>
-
-  <!-- ---------- SCRIPTS ---------- -->
+    </section>
+  </main>
+  <footer><div class="wrap footer-row"><span>© <span id="year">2026</span> Digvijay R. Borse</span><a class="text-link" href="#home">Back to top ↑</a></div></footer>
   <script>
-    // Navbar background toggle on scroll
-    const nav = document.getElementById('nav');
-    window.addEventListener('scroll', () => {
-      nav.classList.toggle('scrolled', window.scrollY > 50);
-      // reveal sections (fade-in)
-      document.querySelectorAll('.fade-in').forEach(el => {
-        const rect = el.getBoundingClientRect();
-        if (rect.top < (window.innerHeight * 0.85)) el.classList.add('show');
-      });
-    });
-    // initial check to show elements on load
-    window.dispatchEvent(new Event('scroll'));
-
-    // Typing animation (works like your earlier logic but robust)
-    const titles = [
-      "Machine Learning Developer",
-      "Python Coder",
-      "Data Analyst",
-      "Researcher (ML/AI)",
-      "Deep Learning Enthusiast"
-    ];
-    let ti = 0, tj = 0, deleting = false;
-    const animated = document.getElementById('animatedText');
-    function typeLoop() {
-      const current = titles[ti];
-      if (!deleting) {
-        tj++;
-        animated.textContent = current.substring(0, tj);
-        if (tj === current.length) {
-          deleting = true;
-          setTimeout(typeLoop, 900);
-          return;
-        }
-        setTimeout(typeLoop, 90);
-      } else {
-        tj--;
-        animated.textContent = current.substring(0, tj);
-        if (tj === 0) {
-          deleting = false;
-          ti = (ti + 1) % titles.length;
-          setTimeout(typeLoop, 200);
-          return;
-        }
-        setTimeout(typeLoop, 45);
-      }
+    // Mobile navigation. Close on selection, Escape, or switching to desktop.
+    const menuToggle = document.querySelector('#menuToggle');
+    const navLinks = document.querySelector('#navLinks');
+    function closeMenu(){
+      menuToggle.setAttribute('aria-expanded','false');
+      navLinks.classList.remove('open');
     }
-    // start typing (delay short to allow load)
-    setTimeout(typeLoop, 500);
-
-    // Contact form: use mailto to open user's email client (simple fallback)
-    document.getElementById('contactForm').addEventListener('submit', function(e){
-      e.preventDefault();
-      const name = encodeURIComponent(document.getElementById('name').value.trim());
-      const email = encodeURIComponent(document.getElementById('email').value.trim());
-      const message = encodeURIComponent(document.getElementById('message').value.trim());
-      const subject = encodeURIComponent('Portfolio Contact from ' + (name || email));
-      const body = encodeURIComponent(`Name: ${name}%0AEmail: ${email}%0A%0A${decodeURIComponent(message)}`);
-      // open mail client
-      window.location.href = `mailto:digvijay.borse22@pccoepune.org?subject=${subject}&body=${body}`;
+    menuToggle.addEventListener('click',()=>{
+      const open=menuToggle.getAttribute('aria-expanded')!=='true';
+      menuToggle.setAttribute('aria-expanded',String(open));
+      navLinks.classList.toggle('open',open);
     });
+    navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMenu));
+    document.addEventListener('keydown',event=>{if(event.key==='Escape'&&navLinks.classList.contains('open')){closeMenu();menuToggle.focus();}});
+    const wide=window.matchMedia('(min-width:761px)');
+    if(wide.addEventListener)wide.addEventListener('change',event=>{if(event.matches)closeMenu();});
 
-    // Small accessibility: close focus outlines elegantly
-    document.addEventListener('keyup', (e) => {
-      if (e.key === 'Tab') document.body.classList.add('show-focus');
+    // Project category filters: no backend or dependency required.
+    const filterButtons=[...document.querySelectorAll('[data-filter]')];
+    const projects=[...document.querySelectorAll('.project[data-categories]')];
+    const projectCount=document.querySelector('#projectCount');
+    function filter(category){
+      let visible=0;
+      projects.forEach(project=>{
+        const matches=category==='all'||project.dataset.categories.split(' ').includes(category);
+        project.hidden=!matches;
+        if(matches)visible++;
+      });
+      filterButtons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.filter===category)));
+      projectCount.textContent=visible+' '+(visible===1?'project':'projects');
+    }
+    filterButtons.forEach(button=>button.addEventListener('click',()=>filter(button.dataset.filter)));
+
+    // Highlight the current section without hiding content on load.
+    if('IntersectionObserver' in window){
+      const navItems=[...navLinks.querySelectorAll('a')];
+      const observer=new IntersectionObserver(entries=>{
+        const visible=entries.filter(e=>e.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio);
+        if(visible.length){
+          const id=visible[0].target.id;
+          navItems.forEach(link=>{
+            if(link.hash==='#'+id)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');
+          });
+        }
+      },{rootMargin:'-22% 0px -55% 0px',threshold:0});
+      document.querySelectorAll('main section[id]').forEach(section=>observer.observe(section));
+    }
+
+    // Reuse existing repository assets. If a local preview lacks them,
+    // try the original published image once; gracefully hide failed images.
+    document.querySelectorAll('img[data-fallback]').forEach(image=>{
+      const onError=()=>{
+        if(image.src!==image.dataset.fallback&&!image.dataset.retried){
+          image.dataset.retried='true';
+          image.src=image.dataset.fallback;
+          return;
+        }
+        if(image.closest('.portrait')){
+          image.style.display='none';
+          image.parentElement.querySelector('.portrait-fallback').style.display='flex';
+        }else{
+          image.closest('.project-image').style.display='none';
+        }
+      };
+      image.addEventListener('error',onError);
+      if(image.complete&&image.naturalWidth===0)onError();
     });
+    document.querySelector('#year').textContent=new Date().getFullYear();
   </script>
 </body>
 </html>
